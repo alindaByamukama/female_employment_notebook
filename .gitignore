@@ -1,0 +1,7 @@
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+questions.md
+female-employment-to-population-ratio.csv
+female-employment-to-population-ratio_metadata.json
+female_employment_analysis.pdf

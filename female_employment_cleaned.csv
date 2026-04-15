@@ -1,0 +1,3884 @@
+Country,Year,Female employment rate,Region
+Afghanistan,2008,42.832,Asia
+Afghanistan,2012,15.481,Asia
+Afghanistan,2014,23.177,Asia
+Afghanistan,2017,18.202,Asia
+Afghanistan,2020,13.73,Asia
+Afghanistan,2021,22.014,Asia
+Albania,2002,43.666,Europe
+Albania,2004,39.0,Europe
+Albania,2005,39.608,Europe
+Albania,2007,30.693,Europe
+Albania,2008,39.392,Europe
+Albania,2009,38.912,Europe
+Albania,2010,39.437,Europe
+Albania,2011,45.271,Europe
+Albania,2012,43.23,Europe
+Albania,2013,38.04,Europe
+Albania,2014,37.157,Europe
+Albania,2015,38.983,Europe
+Albania,2016,42.536,Europe
+Albania,2017,43.369,Europe
+Albania,2018,45.223,Europe
+Albania,2019,46.891,Europe
+Albania,2020,46.022,Europe
+Albania,2021,46.344,Europe
+Albania,2022,50.059,Europe
+Albania,2023,51.597,Europe
+Algeria,1975,2.5,Africa
+Algeria,1984,4.77,Africa
+Algeria,2009,11.42,Africa
+Algeria,2010,11.45,Africa
+Algeria,2014,12.35,Africa
+Algeria,2015,13.6,Africa
+Algeria,2016,13.849,Africa
+Algeria,2017,13.46,Africa
+Angola,2004,46.3,Africa
+Angola,2009,59.205,Africa
+Angola,2010,67.43,Africa
+Angola,2011,69.56,Africa
+Angola,2014,33.651,Africa
+Angola,2019,61.267,Africa
+Angola,2021,63.053,Africa
+Angola,2022,63.547,Africa
+Antigua and Barbuda,1991,59.38,North America
+Antigua and Barbuda,2001,60.47,North America
+Antigua and Barbuda,2018,62.286,North America
+Argentina,1990,31.9,South America
+Argentina,1991,32.0,South America
+Argentina,1992,33.1,South America
+Argentina,1993,33.3,South America
+Argentina,1994,31.1,South America
+Argentina,1995,31.5,South America
+Argentina,1996,31.7,South America
+Argentina,1997,33.6,South America
+Argentina,1998,35.0,South America
+Argentina,1999,35.8,South America
+Argentina,2000,37.2,South America
+Argentina,2001,35.5,South America
+Argentina,2002,37.6,South America
+Argentina,2003,41.2,South America
+Argentina,2004,42.391,South America
+Argentina,2005,42.786,South America
+Argentina,2006,43.921,South America
+Argentina,2007,43.4,South America
+Argentina,2008,43.735,South America
+Argentina,2009,44.301,South America
+Argentina,2010,43.643,South America
+Argentina,2011,44.146,South America
+Argentina,2012,44.13,South America
+Argentina,2013,43.902,South America
+Argentina,2014,43.722,South America
+Argentina,2017,43.474,South America
+Argentina,2018,44.319,South America
+Argentina,2019,44.924,South America
+Argentina,2020,41.02,South America
+Argentina,2021,45.52,South America
+Argentina,2022,48.09,South America
+Argentina,2023,49.56,South America
+Argentina,2024,49.467,South America
+Armenia,2000,29.73,Asia
+Armenia,2001,34.108,Asia
+Armenia,2007,38.008,Asia
+Armenia,2008,36.045,Asia
+Armenia,2009,38.753,Asia
+Armenia,2010,40.079,Asia
+Armenia,2011,42.614,Asia
+Armenia,2012,43.924,Asia
+Armenia,2013,43.774,Asia
+Armenia,2014,44.473,Asia
+Armenia,2015,43.753,Asia
+Armenia,2016,43.208,Asia
+Armenia,2017,43.543,Asia
+Armenia,2018,51.394,Asia
+Armenia,2019,49.542,Asia
+Armenia,2020,54.744,Asia
+Armenia,2021,55.144,Asia
+Armenia,2022,49.67,Asia
+Armenia,2023,51.48,Asia
+Aruba,1991,47.68,North America
+Aruba,2000,51.93,North America
+Aruba,2007,55.61,North America
+Aruba,2010,53.31,North America
+Aruba,2011,53.4,North America
+Australia,1979,40.014,Oceania
+Australia,1980,41.246,Oceania
+Australia,1981,41.422,Oceania
+Australia,1982,40.836,Oceania
+Australia,1983,40.03,Oceania
+Australia,1984,41.007,Oceania
+Australia,1985,42.223,Oceania
+Australia,1986,44.09,Oceania
+Australia,1987,44.716,Oceania
+Australia,1988,45.924,Oceania
+Australia,1989,47.722,Oceania
+Australia,1990,48.488,Oceania
+Australia,1991,47.223,Oceania
+Australia,1992,46.784,Oceania
+Australia,1993,46.533,Oceania
+Australia,1994,47.673,Oceania
+Australia,1995,49.257,Oceania
+Australia,1996,49.361,Oceania
+Australia,1997,49.257,Oceania
+Australia,1998,49.708,Oceania
+Australia,1999,50.058,Oceania
+Australia,2000,51.205,Oceania
+Australia,2001,51.502,Oceania
+Australia,2002,51.838,Oceania
+Australia,2003,52.571,Oceania
+Australia,2004,52.605,Oceania
+Australia,2005,53.996,Oceania
+Australia,2006,54.689,Oceania
+Australia,2007,55.292,Oceania
+Australia,2008,55.873,Oceania
+Australia,2009,55.573,Oceania
+Australia,2010,55.463,Oceania
+Australia,2011,55.741,Oceania
+Australia,2012,55.637,Oceania
+Australia,2013,55.388,Oceania
+Australia,2014,55.033,Oceania
+Australia,2015,55.518,Oceania
+Australia,2016,55.895,Oceania
+Australia,2017,56.461,Oceania
+Australia,2018,57.334,Oceania
+Australia,2019,57.918,Oceania
+Australia,2020,56.31,Oceania
+Australia,2021,58.466,Oceania
+Australia,2022,60.242,Oceania
+Australia,2023,60.566,Oceania
+Australia,2024,60.664,Oceania
+Austria,1980,37.34,Europe
+Austria,1982,37.71,Europe
+Austria,1983,37.13,Europe
+Austria,1984,39.14,Europe
+Austria,1985,38.7,Europe
+Austria,1986,39.31,Europe
+Austria,1987,39.77,Europe
+Austria,1988,40.11,Europe
+Austria,1989,40.62,Europe
+Austria,1995,46.958,Europe
+Austria,1996,46.265,Europe
+Austria,1997,46.131,Europe
+Austria,1998,46.58,Europe
+Austria,1999,47.154,Europe
+Austria,2000,47.128,Europe
+Austria,2001,47.332,Europe
+Austria,2002,48.329,Europe
+Austria,2003,48.596,Europe
+Austria,2004,47.491,Europe
+Austria,2005,48.406,Europe
+Austria,2006,49.187,Europe
+Austria,2007,50.148,Europe
+Austria,2008,51.107,Europe
+Austria,2009,51.393,Europe
+Austria,2010,51.729,Europe
+Austria,2011,52.068,Europe
+Austria,2012,52.441,Europe
+Austria,2013,52.42,Europe
+Austria,2014,52.402,Europe
+Austria,2015,52.48,Europe
+Austria,2016,52.875,Europe
+Austria,2017,53.158,Europe
+Austria,2018,53.409,Europe
+Austria,2019,53.666,Europe
+Austria,2020,53.096,Europe
+Austria,2021,52.496,Europe
+Austria,2022,53.839,Europe
+Austria,2023,53.95,Europe
+Austria,2024,54.075,Europe
+Azerbaijan,1997,44.12,Asia
+Azerbaijan,1998,43.64,Asia
+Azerbaijan,1999,43.29,Asia
+Azerbaijan,2000,63.436,Asia
+Azerbaijan,2001,62.529,Asia
+Azerbaijan,2002,61.657,Asia
+Azerbaijan,2003,60.794,Asia
+Azerbaijan,2004,60.178,Asia
+Azerbaijan,2005,59.409,Asia
+Azerbaijan,2006,58.58,Asia
+Azerbaijan,2007,58.2,Asia
+Azerbaijan,2008,57.84,Asia
+Azerbaijan,2009,57.71,Asia
+Azerbaijan,2010,57.68,Asia
+Azerbaijan,2011,57.5,Asia
+Azerbaijan,2012,57.6,Asia
+Azerbaijan,2013,57.8,Asia
+Azerbaijan,2014,58.3,Asia
+Azerbaijan,2015,58.7,Asia
+Azerbaijan,2016,59.0,Asia
+Azerbaijan,2017,59.2,Asia
+Azerbaijan,2018,59.4,Asia
+Azerbaijan,2019,57.816,Asia
+Azerbaijan,2020,56.549,Asia
+Azerbaijan,2021,57.558,Asia
+Azerbaijan,2022,57.9,Asia
+Bahamas,1979,26.59,North America
+Bahamas,1989,41.19,North America
+Bahamas,1991,60.1,North America
+Bahamas,1992,58.8,North America
+Bahamas,1993,60.2,North America
+Bahamas,1994,61.04,North America
+Bahamas,1995,61.3,North America
+Bahamas,1996,58.2,North America
+Bahamas,1997,62.5,North America
+Bahamas,1998,60.26,North America
+Bahamas,1999,63.5,North America
+Bahamas,2001,66.1,North America
+Bahamas,2002,65.1,North America
+Bahamas,2008,69.0,North America
+Bahamas,2009,59.4,North America
+Bahamas,2011,59.6,North America
+Bahamas,2012,59.42,North America
+Bahamas,2019,67.028,North America
+Bahamas,2023,90.554,North America
+Bahrain,1979,8.56,Asia
+Bahrain,1990,13.5,Asia
+Bahrain,1991,25.79,Asia
+Bahrain,1992,14.5,Asia
+Bahrain,1993,15.6,Asia
+Bahrain,1994,16.2,Asia
+Bahrain,1995,16.0,Asia
+Bahrain,1996,15.8,Asia
+Bahrain,1997,16.1,Asia
+Bahrain,1998,16.9,Asia
+Bahrain,1999,18.2,Asia
+Bahrain,2000,19.2,Asia
+Bahrain,2001,31.78,Asia
+Bahrain,2002,21.0,Asia
+Bahrain,2003,21.2,Asia
+Bahrain,2004,29.4,Asia
+Bahrain,2005,26.39,Asia
+Bahrain,2006,40.51,Asia
+Bahrain,2007,32.0,Asia
+Bahrain,2009,34.92,Asia
+Bahrain,2010,42.08,Asia
+Bahrain,2011,40.81,Asia
+Bahrain,2015,42.01,Asia
+Bangladesh,1984,9.58,Asia
+Bangladesh,1985,9.72,Asia
+Bangladesh,1986,11.49,Asia
+Bangladesh,1989,72.63,Asia
+Bangladesh,1991,68.3,Asia
+Bangladesh,1996,61.03,Asia
+Bangladesh,2000,54.02,Asia
+Bangladesh,2003,24.81,Asia
+Bangladesh,2006,27.121,Asia
+Bangladesh,2010,33.944,Asia
+Bangladesh,2011,8.174,Asia
+Bangladesh,2013,31.076,Asia
+Bangladesh,2016,33.19,Asia
+Bangladesh,2017,33.917,Asia
+Bangladesh,2022,41.232,Asia
+Bangladesh,2023,40.197,Asia
+Bangladesh,2024,37.084,Asia
+Barbados,1978,27.65,North America
+Barbados,1983,43.79,North America
+Barbados,1986,44.38,North America
+Barbados,1987,44.92,North America
+Barbados,1988,47.0,North America
+Barbados,1989,49.9,North America
+Barbados,1990,48.13,North America
+Barbados,2009,56.0,North America
+Barbados,2010,55.42,North America
+Barbados,2011,55.6,North America
+Barbados,2012,53.6,North America
+Barbados,2013,54.83,North America
+Barbados,2014,52.71,North America
+Barbados,2015,55.357,North America
+Barbados,2016,56.518,North America
+Barbados,2017,55.208,North America
+Barbados,2018,54.408,North America
+Barbados,2019,54.754,North America
+Barbados,2021,49.736,North America
+Barbados,2022,53.806,North America
+Barbados,2023,53.376,North America
+Belarus,1997,41.06,Europe
+Belarus,1999,49.787,Europe
+Belarus,2009,52.414,Europe
+Belarus,2015,85.0,Europe
+Belarus,2016,64.102,Europe
+Belarus,2017,64.418,Europe
+Belarus,2018,63.865,Europe
+Belarus,2019,64.214,Europe
+Belarus,2020,63.507,Europe
+Belarus,2021,63.752,Europe
+Belarus,2022,63.878,Europe
+Belarus,2023,63.437,Europe
+Belarus,2024,63.94,Europe
+Belgium,1977,24.64,Europe
+Belgium,1979,25.43,Europe
+Belgium,1980,25.61,Europe
+Belgium,1983,29.835,Europe
+Belgium,1984,29.478,Europe
+Belgium,1985,29.957,Europe
+Belgium,1986,30.317,Europe
+Belgium,1987,30.123,Europe
+Belgium,1988,30.918,Europe
+Belgium,1989,31.506,Europe
+Belgium,1990,32.375,Europe
+Belgium,1991,33.962,Europe
+Belgium,1992,35.206,Europe
+Belgium,1993,35.295,Europe
+Belgium,1994,35.172,Europe
+Belgium,1995,35.583,Europe
+Belgium,1996,35.519,Europe
+Belgium,1997,36.274,Europe
+Belgium,1998,36.784,Europe
+Belgium,1999,38.762,Europe
+Belgium,2000,40.035,Europe
+Belgium,2001,38.969,Europe
+Belgium,2002,39.253,Europe
+Belgium,2003,39.515,Europe
+Belgium,2004,40.584,Europe
+Belgium,2005,41.349,Europe
+Belgium,2006,41.556,Europe
+Belgium,2007,42.597,Europe
+Belgium,2008,43.346,Europe
+Belgium,2009,43.145,Europe
+Belgium,2010,43.648,Europe
+Belgium,2011,43.655,Europe
+Belgium,2012,43.61,Europe
+Belgium,2013,43.866,Europe
+Belgium,2014,44.26,Europe
+Belgium,2015,44.279,Europe
+Belgium,2016,44.164,Europe
+Belgium,2017,45.283,Europe
+Belgium,2018,46.766,Europe
+Belgium,2019,47.37,Europe
+Belgium,2020,46.688,Europe
+Belgium,2021,47.11,Europe
+Belgium,2022,48.133,Europe
+Belgium,2023,48.125,Europe
+Belgium,2024,48.026,Europe
+Belize,1994,29.38,North America
+Belize,1997,30.75,North America
+Belize,1998,31.15,North America
+Belize,1999,31.55,North America
+Belize,2012,41.79,North America
+Belize,2013,40.684,North America
+Belize,2014,40.83,North America
+Belize,2015,42.621,North America
+Belize,2016,43.73,North America
+Belize,2017,44.024,North America
+Belize,2018,46.239,North America
+Belize,2019,49.418,North America
+Benin,2003,75.13,Africa
+Benin,2010,73.79,Africa
+Benin,2011,67.707,Africa
+Benin,2013,42.434,Africa
+Benin,2019,73.366,Africa
+Benin,2022,73.609,Africa
+Bermuda,2000,67.93,North America
+Bermuda,2009,66.735,North America
+Bermuda,2010,66.412,North America
+Bhutan,2005,45.97,Asia
+Bhutan,2006,53.7,Asia
+Bhutan,2009,62.51,Asia
+Bhutan,2010,61.38,Asia
+Bhutan,2011,59.95,Asia
+Bhutan,2012,61.84,Asia
+Bhutan,2013,60.0,Asia
+Bhutan,2014,52.92,Asia
+Bhutan,2015,54.18,Asia
+Bhutan,2018,53.17,Asia
+Bhutan,2019,59.159,Asia
+Bhutan,2020,59.73,Asia
+Bhutan,2021,61.34,Asia
+Bhutan,2022,49.236,Asia
+Bhutan,2023,54.44,Asia
+Bhutan,2024,50.973,Asia
+Bolivia,1980,24.66,South America
+Bolivia,1981,24.03,South America
+Bolivia,1982,24.87,South America
+Bolivia,1985,22.99,South America
+Bolivia,1986,22.3,South America
+Bolivia,1987,22.11,South America
+Bolivia,1989,38.84,South America
+Bolivia,1990,42.858,South America
+Bolivia,1991,43.84,South America
+Bolivia,1992,43.623,South America
+Bolivia,1993,41.0,South America
+Bolivia,1994,43.1,South America
+Bolivia,1995,52.33,South America
+Bolivia,1996,75.21,South America
+Bolivia,1997,32.93,South America
+Bolivia,1999,58.293,South America
+Bolivia,2000,60.11,South America
+Bolivia,2001,61.7,South America
+Bolivia,2002,57.6,South America
+Bolivia,2003,60.7,South America
+Bolivia,2004,60.7,South America
+Bolivia,2005,56.898,South America
+Bolivia,2006,60.292,South America
+Bolivia,2007,40.96,South America
+Bolivia,2008,60.334,South America
+Bolivia,2009,60.613,South America
+Bolivia,2011,60.451,South America
+Bolivia,2012,56.468,South America
+Bolivia,2013,57.377,South America
+Bolivia,2014,59.684,South America
+Bolivia,2015,52.781,South America
+Bolivia,2016,54.817,South America
+Bolivia,2017,56.935,South America
+Bolivia,2018,61.486,South America
+Bolivia,2019,63.757,South America
+Bolivia,2020,53.798,South America
+Bolivia,2021,67.188,South America
+Bolivia,2022,68.856,South America
+Bolivia,2023,70.102,South America
+Bolivia,2024,71.886,South America
+Bosnia and Herzegovina,2001,23.547,Europe
+Bosnia and Herzegovina,2006,19.95,Europe
+Bosnia and Herzegovina,2007,20.637,Europe
+Bosnia and Herzegovina,2008,23.011,Europe
+Bosnia and Herzegovina,2009,23.626,Europe
+Bosnia and Herzegovina,2010,23.127,Europe
+Bosnia and Herzegovina,2011,22.874,Europe
+Bosnia and Herzegovina,2012,22.514,Europe
+Bosnia and Herzegovina,2013,22.939,Europe
+Bosnia and Herzegovina,2014,22.674,Europe
+Bosnia and Herzegovina,2015,23.164,Europe
+Bosnia and Herzegovina,2016,22.423,Europe
+Bosnia and Herzegovina,2017,24.809,Europe
+Bosnia and Herzegovina,2018,24.992,Europe
+Bosnia and Herzegovina,2019,26.628,Europe
+Bosnia and Herzegovina,2020,29.905,Europe
+Bosnia and Herzegovina,2021,33.275,Europe
+Bosnia and Herzegovina,2022,34.762,Europe
+Bosnia and Herzegovina,2023,36.768,Europe
+Bosnia and Herzegovina,2024,36.774,Europe
+Botswana,1985,45.15,Africa
+Botswana,1991,34.8,Africa
+Botswana,1994,39.0,Africa
+Botswana,1996,34.765,Africa
+Botswana,1998,36.65,Africa
+Botswana,2000,40.32,Africa
+Botswana,2006,42.193,Africa
+Botswana,2009,44.833,Africa
+Botswana,2010,41.54,Africa
+Botswana,2011,39.405,Africa
+Botswana,2013,49.11,Africa
+Botswana,2019,45.958,Africa
+Botswana,2020,47.166,Africa
+Botswana,2021,44.115,Africa
+Botswana,2022,44.485,Africa
+Botswana,2023,46.106,Africa
+Botswana,2024,47.98,Africa
+Brazil,1973,37.64,South America
+Brazil,1985,41.93,South America
+Brazil,1986,42.01,South America
+Brazil,1987,43.29,South America
+Brazil,1988,43.4,South America
+Brazil,1989,42.043,South America
+Brazil,1990,42.445,South America
+Brazil,1992,48.426,South America
+Brazil,1993,51.0,South America
+Brazil,1995,45.706,South America
+Brazil,1996,43.788,South America
+Brazil,1997,44.018,South America
+Brazil,1998,43.87,South America
+Brazil,1999,44.471,South America
+Brazil,2001,46.951,South America
+Brazil,2002,48.304,South America
+Brazil,2003,48.07,South America
+Brazil,2004,49.402,South America
+Brazil,2005,50.038,South America
+Brazil,2006,50.491,South America
+Brazil,2007,50.439,South America
+Brazil,2008,50.82,South America
+Brazil,2009,50.451,South America
+Brazil,2011,49.026,South America
+Brazil,2012,47.629,South America
+Brazil,2013,47.747,South America
+Brazil,2014,48.032,South America
+Brazil,2015,47.574,South America
+Brazil,2016,46.039,South America
+Brazil,2017,46.106,South America
+Brazil,2018,46.595,South America
+Brazil,2019,47.292,South America
+Brazil,2020,42.096,South America
+Brazil,2021,43.779,South America
+Brazil,2022,47.571,South America
+Brazil,2023,47.958,South America
+Brazil,2024,49.012,South America
+British Virgin Islands,1991,66.52,North America
+Brunei,1981,28.67,Asia
+Brunei,1991,43.35,Asia
+Brunei,2001,52.43,Asia
+Brunei,2014,54.068,Asia
+Brunei,2017,50.869,Asia
+Brunei,2018,51.54,Asia
+Brunei,2019,50.329,Asia
+Brunei,2020,50.235,Asia
+Brunei,2021,51.365,Asia
+Brunei,2022,49.744,Asia
+Brunei,2023,51.483,Asia
+Brunei,2024,52.092,Asia
+Bulgaria,2000,37.593,Europe
+Bulgaria,2001,37.685,Europe
+Bulgaria,2002,38.047,Europe
+Bulgaria,2003,38.868,Europe
+Bulgaria,2004,40.159,Europe
+Bulgaria,2005,40.033,Europe
+Bulgaria,2006,42.039,Europe
+Bulgaria,2007,44.006,Europe
+Bulgaria,2008,45.538,Europe
+Bulgaria,2009,44.372,Europe
+Bulgaria,2010,43.179,Europe
+Bulgaria,2011,42.429,Europe
+Bulgaria,2012,42.642,Europe
+Bulgaria,2013,42.806,Europe
+Bulgaria,2014,43.559,Europe
+Bulgaria,2015,44.472,Europe
+Bulgaria,2016,44.337,Europe
+Bulgaria,2017,46.572,Europe
+Bulgaria,2018,46.93,Europe
+Bulgaria,2019,47.79,Europe
+Bulgaria,2020,46.402,Europe
+Bulgaria,2021,45.877,Europe
+Bulgaria,2022,47.488,Europe
+Bulgaria,2023,47.666,Europe
+Bulgaria,2024,47.639,Europe
+Burkina Faso,1985,72.8,Africa
+Burkina Faso,1994,72.0,Africa
+Burkina Faso,2006,59.021,Africa
+Burkina Faso,2014,52.84,Africa
+Burkina Faso,2018,36.192,Africa
+Burkina Faso,2019,71.597,Africa
+Burkina Faso,2022,64.715,Africa
+Burkina Faso,2023,39.399,Africa
+Burkina Faso,2024,61.684,Africa
+Burundi,1998,85.8,Africa
+Burundi,2006,74.711,Africa
+Burundi,2014,78.896,Africa
+Burundi,2017,78.92,Africa
+Burundi,2020,77.485,Africa
+Cambodia,1996,76.052,Asia
+Cambodia,1997,70.081,Asia
+Cambodia,1998,69.2,Asia
+Cambodia,1999,78.559,Asia
+Cambodia,2000,74.131,Asia
+Cambodia,2001,79.981,Asia
+Cambodia,2003,74.803,Asia
+Cambodia,2004,77.63,Asia
+Cambodia,2007,73.825,Asia
+Cambodia,2008,71.421,Asia
+Cambodia,2009,76.95,Asia
+Cambodia,2010,80.631,Asia
+Cambodia,2011,81.448,Asia
+Cambodia,2012,60.734,Asia
+Cambodia,2013,74.068,Asia
+Cambodia,2014,73.832,Asia
+Cambodia,2015,73.088,Asia
+Cambodia,2016,75.267,Asia
+Cambodia,2017,76.276,Asia
+Cambodia,2019,69.578,Asia
+Cambodia,2020,76.964,Asia
+Cambodia,2021,73.422,Asia
+Cambodia,2023,74.174,Asia
+Cameroon,1996,57.54,Africa
+Cameroon,2001,56.6,Africa
+Cameroon,2005,36.443,Africa
+Cameroon,2007,75.465,Africa
+Cameroon,2010,67.21,Africa
+Cameroon,2014,64.487,Africa
+Cameroon,2021,55.283,Africa
+Canada,1976,41.947,North America
+Canada,1977,42.266,North America
+Canada,1978,43.363,North America
+Canada,1979,45.086,North America
+Canada,1980,46.387,North America
+Canada,1981,47.724,North America
+Canada,1982,46.529,North America
+Canada,1983,46.844,North America
+Canada,1984,47.692,North America
+Canada,1985,49.123,North America
+Canada,1986,50.284,North America
+Canada,1987,51.262,North America
+Canada,1988,52.717,North America
+Canada,1989,53.595,North America
+Canada,1990,53.766,North America
+Canada,1991,52.769,North America
+Canada,1992,51.942,North America
+Canada,1993,51.506,North America
+Canada,1994,51.884,North America
+Canada,1995,52.241,North America
+Canada,1996,52.128,North America
+Canada,1997,52.636,North America
+Canada,1998,53.716,North America
+Canada,1999,54.616,North America
+Canada,2000,55.422,North America
+Canada,2001,55.657,North America
+Canada,2002,56.567,North America
+Canada,2003,57.46,North America
+Canada,2004,57.738,North America
+Canada,2005,57.672,North America
+Canada,2006,58.045,North America
+Canada,2007,58.751,North America
+Canada,2008,58.854,North America
+Canada,2009,57.958,North America
+Canada,2010,57.802,North America
+Canada,2011,57.696,North America
+Canada,2012,57.896,North America
+Canada,2013,58.141,North America
+Canada,2014,57.687,North America
+Canada,2015,57.591,North America
+Canada,2016,57.517,North America
+Canada,2017,57.892,North America
+Canada,2018,58.028,North America
+Canada,2019,58.453,North America
+Canada,2020,54.111,North America
+Canada,2021,56.57,North America
+Canada,2022,58.316,North America
+Canada,2023,58.388,North America
+Canada,2024,57.468,North America
+Cape Verde,2009,42.048,Africa
+Cape Verde,2015,40.581,Africa
+Cape Verde,2017,45.49,Africa
+Cape Verde,2018,43.09,Africa
+Cape Verde,2019,44.43,Africa
+Cayman Islands,1991,70.85,North America
+Cayman Islands,1999,77.21,North America
+Cayman Islands,2006,77.15,North America
+Cayman Islands,2007,75.82,North America
+Cayman Islands,2008,77.45,North America
+Cayman Islands,2009,76.56,North America
+Cayman Islands,2011,73.31,North America
+Cayman Islands,2012,76.66,North America
+Cayman Islands,2013,75.89,North America
+Cayman Islands,2014,76.58,North America
+Cayman Islands,2015,76.77,North America
+Chad,1993,63.4,Africa
+Chad,2018,48.901,Africa
+Chile,1980,23.72,South America
+Chile,1981,24.2,South America
+Chile,1982,22.37,South America
+Chile,1983,24.19,South America
+Chile,1990,27.891,South America
+Chile,1991,27.589,South America
+Chile,1992,29.038,South America
+Chile,1993,31.025,South America
+Chile,1994,30.786,South America
+Chile,1995,30.725,South America
+Chile,1996,31.237,South America
+Chile,1997,31.94,South America
+Chile,1998,32.435,South America
+Chile,1999,31.795,South America
+Chile,2000,31.891,South America
+Chile,2001,31.425,South America
+Chile,2002,31.459,South America
+Chile,2003,32.782,South America
+Chile,2004,33.875,South America
+Chile,2005,35.098,South America
+Chile,2006,34.835,South America
+Chile,2007,35.744,South America
+Chile,2008,36.984,South America
+Chile,2009,36.877,South America
+Chile,2010,42.236,South America
+Chile,2011,44.614,South America
+Chile,2012,45.219,South America
+Chile,2013,46.129,South America
+Chile,2014,46.733,South America
+Chile,2015,46.788,South America
+Chile,2016,47.08,South America
+Chile,2017,47.806,South America
+Chile,2018,48.036,South America
+Chile,2019,48.408,South America
+Chile,2020,40.455,South America
+Chile,2021,42.205,South America
+Chile,2022,45.69,South America
+Chile,2023,47.169,South America
+Chile,2024,47.839,South America
+China,2000,65.295,Asia
+Colombia,1980,12.58,South America
+Colombia,1989,41.15,South America
+Colombia,1990,39.84,South America
+Colombia,1991,45.8,South America
+Colombia,1992,46.12,South America
+Colombia,1993,50.23,South America
+Colombia,1994,48.82,South America
+Colombia,1997,43.96,South America
+Colombia,1998,44.55,South America
+Colombia,1999,44.46,South America
+Colombia,2000,43.12,South America
+Colombia,2001,43.16,South America
+Colombia,2002,43.005,South America
+Colombia,2003,44.681,South America
+Colombia,2004,43.53,South America
+Colombia,2005,43.871,South America
+Colombia,2007,42.606,South America
+Colombia,2008,42.81,South America
+Colombia,2009,45.2,South America
+Colombia,2010,46.754,South America
+Colombia,2011,47.791,South America
+Colombia,2012,48.94,South America
+Colombia,2013,48.864,South America
+Colombia,2014,48.943,South America
+Colombia,2015,49.27,South America
+Colombia,2016,48.603,South America
+Colombia,2017,48.121,South America
+Colombia,2018,47.017,South America
+Colombia,2019,45.698,South America
+Colombia,2020,41.266,South America
+Colombia,2021,42.389,South America
+Colombia,2022,44.361,South America
+Colombia,2023,45.861,South America
+Colombia,2024,45.745,South America
+Comoros,2004,30.936,Africa
+Comoros,2014,29.586,Africa
+Comoros,2021,44.858,Africa
+Congo,2005,52.82,Africa
+Congo,2009,39.144,Africa
+Costa Rica,2001,38.473,North America
+Costa Rica,2002,37.96,North America
+Costa Rica,2003,38.132,North America
+Costa Rica,2004,36.505,North America
+Costa Rica,2005,39.392,North America
+Costa Rica,2006,39.719,North America
+Costa Rica,2007,41.464,North America
+Costa Rica,2008,41.794,North America
+Costa Rica,2009,40.465,North America
+Costa Rica,2010,40.382,North America
+Costa Rica,2011,40.684,North America
+Costa Rica,2012,45.617,North America
+Costa Rica,2013,46.022,North America
+Costa Rica,2014,45.708,North America
+Costa Rica,2015,44.64,North America
+Costa Rica,2016,41.106,North America
+Costa Rica,2017,41.202,North America
+Costa Rica,2018,42.865,North America
+Costa Rica,2019,45.088,North America
+Costa Rica,2020,38.121,North America
+Costa Rica,2021,39.953,North America
+Costa Rica,2022,42.454,North America
+Costa Rica,2023,39.366,North America
+Costa Rica,2024,42.213,North America
+Cote d'Ivoire,1998,46.32,Africa
+Cote d'Ivoire,2012,57.941,Africa
+Cote d'Ivoire,2013,66.024,Africa
+Cote d'Ivoire,2016,56.925,Africa
+Cote d'Ivoire,2017,44.385,Africa
+Cote d'Ivoire,2019,54.542,Africa
+Cote d'Ivoire,2022,58.058,Africa
+Croatia,2000,36.371,Europe
+Croatia,2001,34.878,Europe
+Croatia,2002,36.377,Europe
+Croatia,2003,36.123,Europe
+Croatia,2004,36.979,Europe
+Croatia,2005,36.723,Europe
+Croatia,2006,37.376,Europe
+Croatia,2007,40.023,Europe
+Croatia,2008,41.002,Europe
+Croatia,2009,41.701,Europe
+Croatia,2010,40.458,Europe
+Croatia,2011,38.487,Europe
+Croatia,2012,37.829,Europe
+Croatia,2013,37.504,Europe
+Croatia,2014,38.311,Europe
+Croatia,2015,39.279,Europe
+Croatia,2016,39.508,Europe
+Croatia,2017,40.466,Europe
+Croatia,2018,41.395,Europe
+Croatia,2019,42.182,Europe
+Croatia,2020,41.67,Europe
+Croatia,2021,42.832,Europe
+Croatia,2022,43.967,Europe
+Croatia,2023,44.753,Europe
+Croatia,2024,46.825,Europe
+Cuba,2002,34.214,North America
+Cuba,2004,37.1,North America
+Cuba,2006,38.41,North America
+Cuba,2007,40.0,North America
+Cuba,2009,41.5,North America
+Cuba,2010,40.7,North America
+Cuba,2011,40.13,North America
+Cuba,2012,39.299,North America
+Cuba,2013,55.3,North America
+Curacao,2018,44.14,North America
+Curacao,2020,43.04,North America
+Cyprus,1977,19.26,Asia
+Cyprus,1978,20.36,Asia
+Cyprus,1985,30.3,Asia
+Cyprus,1987,31.63,Asia
+Cyprus,1988,44.34,Asia
+Cyprus,1989,45.5,Asia
+Cyprus,1990,46.06,Asia
+Cyprus,1991,45.11,Asia
+Cyprus,1992,44.99,Asia
+Cyprus,1995,45.57,Asia
+Cyprus,1999,42.957,Asia
+Cyprus,2000,45.528,Asia
+Cyprus,2001,48.805,Asia
+Cyprus,2002,50.25,Asia
+Cyprus,2003,51.386,Asia
+Cyprus,2004,50.028,Asia
+Cyprus,2005,49.85,Asia
+Cyprus,2006,51.425,Asia
+Cyprus,2007,53.249,Asia
+Cyprus,2008,53.477,Asia
+Cyprus,2009,53.597,Asia
+Cyprus,2010,54.131,Asia
+Cyprus,2011,53.071,Asia
+Cyprus,2012,50.648,Asia
+Cyprus,2013,48.416,Asia
+Cyprus,2014,49.754,Asia
+Cyprus,2015,49.189,Asia
+Cyprus,2016,48.879,Asia
+Cyprus,2017,50.419,Asia
+Cyprus,2018,52.357,Asia
+Cyprus,2019,52.876,Asia
+Cyprus,2020,52.276,Asia
+Cyprus,2021,53.258,Asia
+Cyprus,2022,55.019,Asia
+Cyprus,2023,57.594,Asia
+Cyprus,2024,57.321,Asia
+Czechia,1993,49.468,Europe
+Czechia,1994,49.837,Europe
+Czechia,1995,49.823,Europe
+Czechia,1996,49.442,Europe
+Czechia,1997,48.824,Europe
+Czechia,1998,47.669,Europe
+Czechia,1999,46.634,Europe
+Czechia,2000,46.179,Europe
+Czechia,2001,46.208,Europe
+Czechia,2002,46.337,Europe
+Czechia,2003,45.778,Europe
+Czechia,2004,45.534,Europe
+Czechia,2005,45.684,Europe
+Czechia,2006,46.083,Europe
+Czechia,2007,46.423,Europe
+Czechia,2008,46.554,Europe
+Czechia,2009,45.701,Europe
+Czechia,2010,45.147,Europe
+Czechia,2011,45.566,Europe
+Czechia,2012,45.936,Europe
+Czechia,2013,46.695,Europe
+Czechia,2014,47.101,Europe
+Czechia,2015,48.138,Europe
+Czechia,2016,49.441,Europe
+Czechia,2017,50.417,Europe
+Czechia,2018,51.296,Europe
+Czechia,2019,51.335,Europe
+Czechia,2020,50.279,Europe
+Czechia,2021,50.176,Europe
+Czechia,2022,50.717,Europe
+Czechia,2023,50.173,Europe
+Czechia,2024,51.832,Europe
+Democratic Republic of Congo,2005,69.666,Africa
+Democratic Republic of Congo,2012,60.267,Africa
+Democratic Republic of Congo,2016,55.093,Africa
+Democratic Republic of Congo,2020,59.635,Africa
+Denmark,1974,49.11,Europe
+Denmark,1976,49.69,Europe
+Denmark,1977,50.34,Europe
+Denmark,1978,52.0,Europe
+Denmark,1979,50.86,Europe
+Denmark,1981,50.89,Europe
+Denmark,1983,52.174,Europe
+Denmark,1984,53.277,Europe
+Denmark,1985,53.999,Europe
+Denmark,1986,56.057,Europe
+Denmark,1987,56.054,Europe
+Denmark,1988,56.329,Europe
+Denmark,1989,55.157,Europe
+Denmark,1990,55.978,Europe
+Denmark,1991,55.52,Europe
+Denmark,1992,56.237,Europe
+Denmark,1993,54.997,Europe
+Denmark,1994,53.047,Europe
+Denmark,1995,52.504,Europe
+Denmark,1996,53.793,Europe
+Denmark,1997,55.211,Europe
+Denmark,1998,55.701,Europe
+Denmark,1999,56.487,Europe
+Denmark,2000,57.223,Europe
+Denmark,2001,56.807,Europe
+Denmark,2002,57.64,Europe
+Denmark,2003,56.287,Europe
+Denmark,2004,57.1,Europe
+Denmark,2005,57.204,Europe
+Denmark,2006,58.169,Europe
+Denmark,2007,58.116,Europe
+Denmark,2008,57.467,Europe
+Denmark,2009,56.269,Europe
+Denmark,2010,54.867,Europe
+Denmark,2011,54.124,Europe
+Denmark,2012,53.618,Europe
+Denmark,2013,53.177,Europe
+Denmark,2014,52.947,Europe
+Denmark,2015,53.027,Europe
+Denmark,2016,53.888,Europe
+Denmark,2017,54.123,Europe
+Denmark,2018,54.484,Europe
+Denmark,2019,54.933,Europe
+Denmark,2020,54.325,Europe
+Denmark,2021,55.071,Europe
+Denmark,2022,56.751,Europe
+Denmark,2023,56.55,Europe
+Denmark,2024,56.899,Europe
+Djibouti,2017,11.67,Africa
+Dominica,1989,37.93,North America
+Dominica,1991,23.08,North America
+Dominica,1997,43.78,North America
+Dominica,1999,43.92,North America
+Dominica,2001,40.8,North America
+Dominican Republic,1991,25.1,North America
+Dominican Republic,1992,27.8,North America
+Dominican Republic,1993,27.0,North America
+Dominican Republic,1994,27.2,North America
+Dominican Republic,1995,26.3,North America
+Dominican Republic,1996,30.79,North America
+Dominican Republic,1998,25.8,North America
+Dominican Republic,1999,27.5,North America
+Dominican Republic,2000,35.738,North America
+Dominican Republic,2001,34.235,North America
+Dominican Republic,2002,36.089,North America
+Dominican Republic,2003,35.337,North America
+Dominican Republic,2004,35.316,North America
+Dominican Republic,2005,35.915,North America
+Dominican Republic,2006,37.094,North America
+Dominican Republic,2007,37.312,North America
+Dominican Republic,2008,38.868,North America
+Dominican Republic,2009,35.942,North America
+Dominican Republic,2010,38.789,North America
+Dominican Republic,2011,40.078,North America
+Dominican Republic,2012,41.108,North America
+Dominican Republic,2013,40.399,North America
+Dominican Republic,2014,41.044,North America
+Dominican Republic,2015,43.092,North America
+Dominican Republic,2016,43.804,North America
+Dominican Republic,2017,45.234,North America
+Dominican Republic,2018,45.934,North America
+Dominican Republic,2019,47.771,North America
+Dominican Republic,2020,43.445,North America
+Dominican Republic,2021,45.031,North America
+Dominican Republic,2022,46.537,North America
+Dominican Republic,2023,48.385,North America
+Dominican Republic,2024,49.286,North America
+East Timor,2001,35.856,Asia
+East Timor,2007,44.111,Asia
+East Timor,2010,25.659,Asia
+East Timor,2013,42.062,Asia
+East Timor,2015,44.252,Asia
+East Timor,2016,57.534,Asia
+East Timor,2021,27.072,Asia
+East Timor,2022,40.234,Asia
+Ecuador,1996,42.26,South America
+Ecuador,1997,43.09,South America
+Ecuador,1998,44.53,South America
+Ecuador,2000,43.014,South America
+Ecuador,2001,51.876,South America
+Ecuador,2002,46.68,South America
+Ecuador,2003,46.174,South America
+Ecuador,2004,49.864,South America
+Ecuador,2005,49.529,South America
+Ecuador,2006,50.505,South America
+Ecuador,2007,50.08,South America
+Ecuador,2008,49.594,South America
+Ecuador,2009,46.958,South America
+Ecuador,2010,45.857,South America
+Ecuador,2011,45.308,South America
+Ecuador,2012,46.46,South America
+Ecuador,2013,46.548,South America
+Ecuador,2014,45.955,South America
+Ecuador,2015,49.794,South America
+Ecuador,2016,52.396,South America
+Ecuador,2017,53.618,South America
+Ecuador,2018,52.237,South America
+Ecuador,2019,52.028,South America
+Ecuador,2020,44.816,South America
+Ecuador,2021,50.684,South America
+Ecuador,2022,51.979,South America
+Ecuador,2023,50.639,South America
+Ecuador,2024,50.221,South America
+Egypt,1973,4.35,Africa
+Egypt,1975,4.82,Africa
+Egypt,1977,5.66,Africa
+Egypt,1978,6.6,Africa
+Egypt,1979,5.22,Africa
+Egypt,1980,5.51,Africa
+Egypt,1981,3.81,Africa
+Egypt,1982,3.8,Africa
+Egypt,1983,14.78,Africa
+Egypt,1984,15.43,Africa
+Egypt,1989,27.42,Africa
+Egypt,1990,21.92,Africa
+Egypt,1991,17.31,Africa
+Egypt,1992,19.15,Africa
+Egypt,1993,17.35,Africa
+Egypt,1994,17.89,Africa
+Egypt,1995,16.56,Africa
+Egypt,1996,11.5,Africa
+Egypt,1998,15.58,Africa
+Egypt,1999,16.33,Africa
+Egypt,2000,10.4,Africa
+Egypt,2001,15.27,Africa
+Egypt,2002,13.96,Africa
+Egypt,2008,17.624,Africa
+Egypt,2009,17.671,Africa
+Egypt,2010,17.957,Africa
+Egypt,2011,17.354,Africa
+Egypt,2012,17.014,Africa
+Egypt,2013,17.378,Africa
+Egypt,2014,17.529,Africa
+Egypt,2015,17.041,Africa
+Egypt,2016,17.505,Africa
+Egypt,2017,16.869,Africa
+Egypt,2018,14.382,Africa
+Egypt,2019,12.227,Africa
+Egypt,2020,11.837,Africa
+Egypt,2021,12.873,Africa
+Egypt,2022,12.223,Africa
+Egypt,2023,15.456,Africa
+Egypt,2024,20.993,Africa
+El Salvador,1992,28.7,North America
+El Salvador,1995,34.4,North America
+El Salvador,1996,38.86,North America
+El Salvador,1997,39.18,North America
+El Salvador,1998,41.85,North America
+El Salvador,1999,41.65,North America
+El Salvador,2000,42.6,North America
+El Salvador,2001,42.2,North America
+El Salvador,2002,39.7,North America
+El Salvador,2003,40.76,North America
+El Salvador,2004,38.41,North America
+El Salvador,2005,42.6,North America
+El Salvador,2006,45.01,North America
+El Salvador,2007,45.0,North America
+El Salvador,2008,45.56,North America
+El Salvador,2009,45.24,North America
+El Salvador,2010,44.842,North America
+El Salvador,2011,44.981,North America
+El Salvador,2012,45.814,North America
+El Salvador,2013,46.988,North America
+El Salvador,2014,45.549,North America
+El Salvador,2015,44.386,North America
+El Salvador,2016,44.738,North America
+El Salvador,2017,43.907,North America
+El Salvador,2018,43.788,North America
+El Salvador,2019,44.28,North America
+El Salvador,2020,42.901,North America
+El Salvador,2021,43.249,North America
+El Salvador,2022,44.848,North America
+El Salvador,2023,47.153,North America
+El Salvador,2024,45.081,North America
+Estonia,1990,66.001,Europe
+Estonia,1991,63.778,Europe
+Estonia,1992,59.579,Europe
+Estonia,1993,55.832,Europe
+Estonia,1994,54.746,Europe
+Estonia,1995,52.921,Europe
+Estonia,1996,52.545,Europe
+Estonia,1997,52.876,Europe
+Estonia,1998,48.129,Europe
+Estonia,1999,46.382,Europe
+Estonia,2000,46.541,Europe
+Estonia,2001,45.385,Europe
+Estonia,2002,46.747,Europe
+Estonia,2003,46.992,Europe
+Estonia,2004,48.612,Europe
+Estonia,2005,49.92,Europe
+Estonia,2006,51.719,Europe
+Estonia,2007,52.028,Europe
+Estonia,2008,51.93,Europe
+Estonia,2009,49.066,Europe
+Estonia,2010,47.331,Europe
+Estonia,2011,49.233,Europe
+Estonia,2012,50.373,Europe
+Estonia,2013,50.882,Europe
+Estonia,2014,50.87,Europe
+Estonia,2015,52.574,Europe
+Estonia,2016,53.209,Europe
+Estonia,2017,54.418,Europe
+Estonia,2018,54.686,Europe
+Estonia,2019,54.981,Europe
+Estonia,2020,53.743,Europe
+Estonia,2021,55.055,Europe
+Estonia,2022,57.563,Europe
+Estonia,2023,57.909,Europe
+Estonia,2024,58.209,Europe
+Eswatini,1995,36.6,Africa
+Eswatini,2016,35.626,Africa
+Eswatini,2021,30.42,Africa
+Eswatini,2023,30.551,Africa
+Ethiopia,1999,51.72,Africa
+Ethiopia,2005,72.361,Africa
+Ethiopia,2013,72.112,Africa
+Ethiopia,2021,54.566,Africa
+Fiji,1996,36.28,Oceania
+Fiji,2004,33.4,Oceania
+Fiji,2005,33.04,Oceania
+Fiji,2007,30.82,Oceania
+Fiji,2011,43.358,Oceania
+Fiji,2014,37.78,Oceania
+Fiji,2016,36.415,Oceania
+Fiji,2024,35.164,Oceania
+Finland,1977,42.8,Europe
+Finland,1979,53.61,Europe
+Finland,1980,44.01,Europe
+Finland,1981,54.96,Europe
+Finland,1982,67.49,Europe
+Finland,1984,55.93,Europe
+Finland,1985,56.86,Europe
+Finland,1986,56.3,Europe
+Finland,1987,55.91,Europe
+Finland,1988,55.98,Europe
+Finland,1989,57.31,Europe
+Finland,1990,63.066,Europe
+Finland,1991,60.293,Europe
+Finland,1992,56.152,Europe
+Finland,1993,52.443,Europe
+Finland,1995,47.173,Europe
+Finland,1996,46.106,Europe
+Finland,1997,46.534,Europe
+Finland,1998,47.64,Europe
+Finland,1999,50.894,Europe
+Finland,2000,51.318,Europe
+Finland,2001,52.23,Europe
+Finland,2002,52.742,Europe
+Finland,2003,52.492,Europe
+Finland,2004,51.69,Europe
+Finland,2005,52.534,Europe
+Finland,2006,53.052,Europe
+Finland,2007,53.25,Europe
+Finland,2008,53.548,Europe
+Finland,2009,52.642,Europe
+Finland,2010,51.743,Europe
+Finland,2011,51.846,Europe
+Finland,2012,52.04,Europe
+Finland,2013,51.361,Europe
+Finland,2014,51.062,Europe
+Finland,2015,50.697,Europe
+Finland,2016,50.296,Europe
+Finland,2017,50.58,Europe
+Finland,2018,51.801,Europe
+Finland,2019,52.342,Europe
+Finland,2020,51.123,Europe
+Finland,2021,52.684,Europe
+Finland,2022,54.464,Europe
+Finland,2023,54.752,Europe
+Finland,2024,53.289,Europe
+France,1979,38.88,Europe
+France,1980,38.86,Europe
+France,1981,38.84,Europe
+France,1982,39.23,Europe
+France,1983,41.057,Europe
+France,1984,40.826,Europe
+France,1985,40.606,Europe
+France,1986,41.316,Europe
+France,1987,40.548,Europe
+France,1988,40.711,Europe
+France,1989,40.886,Europe
+France,1990,41.021,Europe
+France,1991,41.434,Europe
+France,1992,41.236,Europe
+France,1993,41.372,Europe
+France,1994,41.022,Europe
+France,1995,41.441,Europe
+France,1996,41.559,Europe
+France,1997,41.309,Europe
+France,1998,41.737,Europe
+France,1999,42.117,Europe
+France,2000,43.091,Europe
+France,2001,43.729,Europe
+France,2002,44.257,Europe
+France,2003,45.728,Europe
+France,2004,45.189,Europe
+France,2005,45.403,Europe
+France,2006,45.546,Europe
+France,2007,46.402,Europe
+France,2008,46.922,Europe
+France,2009,46.55,Europe
+France,2010,46.412,Europe
+France,2011,46.283,Europe
+France,2012,46.367,Europe
+France,2013,46.664,Europe
+France,2014,46.465,Europe
+France,2015,46.53,Europe
+France,2016,46.53,Europe
+France,2017,46.499,Europe
+France,2018,46.773,Europe
+France,2019,46.977,Europe
+France,2020,46.603,Europe
+France,2021,48.228,Europe
+France,2022,48.811,Europe
+France,2023,49.013,Europe
+France,2024,49.036,Europe
+French Polynesia,1988,38.96,Oceania
+French Polynesia,1996,40.7,Oceania
+French Polynesia,2002,41.22,Oceania
+French Polynesia,2007,41.2,Oceania
+French Polynesia,2012,37.92,Oceania
+Gabon,1993,46.14,Africa
+Gabon,2005,41.52,Africa
+Gabon,2010,28.53,Africa
+Gambia,2012,46.249,Africa
+Gambia,2018,55.08,Africa
+Gambia,2023,42.74,Africa
+Georgia,1998,49.9,Asia
+Georgia,1999,51.15,Asia
+Georgia,2000,54.0,Asia
+Georgia,2001,52.05,Asia
+Georgia,2002,49.86,Asia
+Georgia,2003,50.92,Asia
+Georgia,2004,50.16,Asia
+Georgia,2005,48.82,Asia
+Georgia,2006,47.4,Asia
+Georgia,2007,48.1,Asia
+Georgia,2008,44.9,Asia
+Georgia,2009,44.225,Asia
+Georgia,2010,46.01,Asia
+Georgia,2011,46.467,Asia
+Georgia,2012,46.865,Asia
+Georgia,2013,47.319,Asia
+Georgia,2014,49.045,Asia
+Georgia,2015,50.747,Asia
+Georgia,2016,50.574,Asia
+Georgia,2017,50.787,Asia
+Georgia,2018,49.335,Asia
+Georgia,2019,48.992,Asia
+Georgia,2020,49.386,Asia
+Georgia,2021,50.558,Asia
+Georgia,2022,51.498,Asia
+Georgia,2023,52.66,Asia
+Georgia,2024,55.198,Asia
+Germany,1983,37.089,Europe
+Germany,1984,37.351,Europe
+Germany,1985,37.634,Europe
+Germany,1986,38.144,Europe
+Germany,1987,38.164,Europe
+Germany,1988,38.784,Europe
+Germany,1989,39.35,Europe
+Germany,1990,42.579,Europe
+Germany,1991,44.997,Europe
+Germany,1992,43.929,Europe
+Germany,1993,43.167,Europe
+Germany,1994,42.852,Europe
+Germany,1995,43.086,Europe
+Germany,1996,43.251,Europe
+Germany,1997,43.078,Europe
+Germany,1998,43.356,Europe
+Germany,1999,44.441,Europe
+Germany,2000,44.817,Europe
+Germany,2001,45.458,Europe
+Germany,2002,45.306,Europe
+Germany,2003,45.121,Europe
+Germany,2004,44.451,Europe
+Germany,2005,45.479,Europe
+Germany,2006,46.834,Europe
+Germany,2007,48.051,Europe
+Germany,2008,48.507,Europe
+Germany,2009,49.356,Europe
+Germany,2010,49.25,Europe
+Germany,2011,51.211,Europe
+Germany,2012,51.232,Europe
+Germany,2013,51.878,Europe
+Germany,2014,52.29,Europe
+Germany,2015,52.414,Europe
+Germany,2016,53.546,Europe
+Germany,2017,54.078,Europe
+Germany,2018,54.232,Europe
+Germany,2019,55.125,Europe
+Germany,2020,53.491,Europe
+Germany,2021,53.644,Europe
+Germany,2022,54.334,Europe
+Germany,2023,54.941,Europe
+Germany,2024,54.957,Europe
+Ghana,1988,63.2,Africa
+Ghana,1989,61.0,Africa
+Ghana,1991,73.848,Africa
+Ghana,1992,74.2,Africa
+Ghana,1998,60.5,Africa
+Ghana,1999,75.8,Africa
+Ghana,2000,64.84,Africa
+Ghana,2006,65.589,Africa
+Ghana,2010,65.4,Africa
+Ghana,2013,71.97,Africa
+Ghana,2015,61.195,Africa
+Ghana,2017,67.072,Africa
+Ghana,2021,50.498,Africa
+Ghana,2022,60.139,Africa
+Greece,1981,28.43,Europe
+Greece,1982,27.33,Europe
+Greece,1983,29.681,Europe
+Greece,1984,29.857,Europe
+Greece,1985,30.645,Europe
+Greece,1986,30.594,Europe
+Greece,1987,30.241,Europe
+Greece,1988,30.733,Europe
+Greece,1989,31.128,Europe
+Greece,1990,31.092,Europe
+Greece,1991,28.722,Europe
+Greece,1992,29.616,Europe
+Greece,1993,29.404,Europe
+Greece,1994,29.972,Europe
+Greece,1995,30.339,Europe
+Greece,1996,30.905,Europe
+Greece,1997,30.633,Europe
+Greece,1998,32.297,Europe
+Greece,1999,32.52,Europe
+Greece,2000,32.926,Europe
+Greece,2001,32.657,Europe
+Greece,2002,33.187,Europe
+Greece,2003,33.913,Europe
+Greece,2004,34.446,Europe
+Greece,2005,34.97,Europe
+Greece,2006,36.077,Europe
+Greece,2007,36.334,Europe
+Greece,2008,37.056,Europe
+Greece,2009,37.185,Europe
+Greece,2010,36.358,Europe
+Greece,2011,33.9,Europe
+Greece,2012,31.111,Europe
+Greece,2013,29.633,Europe
+Greece,2014,30.411,Europe
+Greece,2015,31.461,Europe
+Greece,2016,31.968,Europe
+Greece,2017,32.702,Europe
+Greece,2018,33.226,Europe
+Greece,2019,34.556,Europe
+Greece,2020,35.007,Europe
+Greece,2021,35.314,Europe
+Greece,2022,37.349,Europe
+Greece,2023,38.445,Europe
+Greece,2024,39.521,Europe
+Greenland,2008,58.0,North America
+Greenland,2009,58.0,North America
+Greenland,2010,57.0,North America
+Greenland,2011,57.0,North America
+Greenland,2012,56.0,North America
+Greenland,2013,57.0,North America
+Greenland,2014,56.0,North America
+Greenland,2015,57.0,North America
+Grenada,1988,36.36,North America
+Grenada,1998,43.3,North America
+Grenada,2018,46.994,North America
+Grenada,2019,51.704,North America
+Grenada,2020,39.581,North America
+Grenada,2021,46.655,North America
+Grenada,2023,52.635,North America
+Guam,1980,43.5,Oceania
+Guam,1990,53.0,Oceania
+Guam,2000,33.65,Oceania
+Guam,2002,49.5,Oceania
+Guam,2004,48.7,Oceania
+Guam,2005,50.9,Oceania
+Guam,2006,51.5,Oceania
+Guam,2007,43.9,Oceania
+Guam,2009,48.4,Oceania
+Guam,2010,51.2,Oceania
+Guam,2011,47.7,Oceania
+Guatemala,2000,44.9,North America
+Guatemala,2002,45.597,North America
+Guatemala,2003,46.675,North America
+Guatemala,2004,41.014,North America
+Guatemala,2006,49.75,North America
+Guatemala,2010,40.381,North America
+Guatemala,2011,37.603,North America
+Guatemala,2012,43.985,North America
+Guatemala,2013,38.856,North America
+Guatemala,2014,39.203,North America
+Guatemala,2015,37.489,North America
+Guatemala,2016,38.697,North America
+Guatemala,2017,37.827,North America
+Guatemala,2018,38.007,North America
+Guatemala,2019,36.734,North America
+Guatemala,2021,41.98,North America
+Guatemala,2022,39.641,North America
+Guatemala,2023,50.783,North America
+Guatemala,2024,48.396,North America
+Guinea,2002,60.579,Africa
+Guinea,2014,46.55,Africa
+Guinea,2019,40.701,Africa
+Guinea-Bissau,2018,55.02,Africa
+Guinea-Bissau,2019,39.934,Africa
+Guinea-Bissau,2022,59.014,Africa
+Guyana,1987,26.94,South America
+Guyana,2002,29.21,South America
+Guyana,2018,36.48,South America
+Guyana,2019,34.267,South America
+Haiti,1980,55.08,North America
+Haiti,1990,44.2,North America
+Haiti,2003,28.023,North America
+Haiti,2012,45.322,North America
+Honduras,1991,32.21,North America
+Honduras,1992,34.64,North America
+Honduras,1995,34.66,North America
+Honduras,1998,42.12,North America
+Honduras,1999,46.24,North America
+Honduras,2001,38.34,North America
+Honduras,2002,35.9,North America
+Honduras,2003,37.4,North America
+Honduras,2004,36.46,North America
+Honduras,2005,39.548,North America
+Honduras,2006,37.709,North America
+Honduras,2007,37.098,North America
+Honduras,2008,38.725,North America
+Honduras,2009,39.941,North America
+Honduras,2010,41.013,North America
+Honduras,2011,37.904,North America
+Honduras,2012,37.057,North America
+Honduras,2013,40.97,North America
+Honduras,2014,42.629,North America
+Honduras,2015,43.358,North America
+Honduras,2016,42.748,North America
+Honduras,2017,43.096,North America
+Honduras,2018,47.102,North America
+Honduras,2019,41.798,North America
+Honduras,2020,41.253,North America
+Honduras,2021,43.507,North America
+Honduras,2022,38.947,North America
+Honduras,2023,36.843,North America
+Honduras,2024,38.684,North America
+Hong Kong,1979,42.07,Asia
+Hong Kong,1980,43.23,Asia
+Hong Kong,1981,46.84,Asia
+Hong Kong,1982,45.96,Asia
+Hong Kong,1983,45.88,Asia
+Hong Kong,1984,47.32,Asia
+Hong Kong,1985,47.2,Asia
+Hong Kong,1986,47.59,Asia
+Hong Kong,1987,47.6,Asia
+Hong Kong,1988,47.3,Asia
+Hong Kong,1989,46.17,Asia
+Hong Kong,2009,50.93,Asia
+Hong Kong,2010,50.092,Asia
+Hong Kong,2011,51.471,Asia
+Hong Kong,2012,52.065,Asia
+Hong Kong,2013,52.869,Asia
+Hong Kong,2014,52.904,Asia
+Hong Kong,2015,52.996,Asia
+Hong Kong,2016,53.108,Asia
+Hong Kong,2017,53.581,Asia
+Hong Kong,2018,53.914,Asia
+Hong Kong,2019,53.809,Asia
+Hong Kong,2020,51.753,Asia
+Hong Kong,2021,51.898,Asia
+Hong Kong,2022,51.047,Asia
+Hong Kong,2023,50.978,Asia
+Hong Kong,2024,51.078,Asia
+Hungary,1978,40.97,Europe
+Hungary,1979,41.18,Europe
+Hungary,1981,45.21,Europe
+Hungary,1985,44.8,Europe
+Hungary,1986,44.93,Europe
+Hungary,1987,44.79,Europe
+Hungary,1988,45.25,Europe
+Hungary,1989,45.38,Europe
+Hungary,1990,44.73,Europe
+Hungary,1991,42.74,Europe
+Hungary,1992,46.593,Europe
+Hungary,1993,43.466,Europe
+Hungary,1996,36.38,Europe
+Hungary,1997,36.042,Europe
+Hungary,1998,37.25,Europe
+Hungary,1999,38.888,Europe
+Hungary,2000,39.262,Europe
+Hungary,2001,39.123,Europe
+Hungary,2002,39.288,Europe
+Hungary,2003,40.088,Europe
+Hungary,2004,39.772,Europe
+Hungary,2005,39.883,Europe
+Hungary,2006,39.966,Europe
+Hungary,2007,39.653,Europe
+Hungary,2008,39.312,Europe
+Hungary,2009,38.66,Europe
+Hungary,2010,39.107,Europe
+Hungary,2011,39.136,Europe
+Hungary,2012,40.198,Europe
+Hungary,2013,40.554,Europe
+Hungary,2014,42.782,Europe
+Hungary,2015,44.023,Europe
+Hungary,2016,45.581,Europe
+Hungary,2017,46.159,Europe
+Hungary,2018,46.92,Europe
+Hungary,2019,47.211,Europe
+Hungary,2020,46.544,Europe
+Hungary,2021,50.703,Europe
+Hungary,2022,51.839,Europe
+Hungary,2023,52.271,Europe
+Hungary,2024,52.92,Europe
+Iceland,1991,70.78,Europe
+Iceland,1992,70.57,Europe
+Iceland,1993,70.33,Europe
+Iceland,1994,70.73,Europe
+Iceland,1995,73.612,Europe
+Iceland,1996,73.133,Europe
+Iceland,1997,71.555,Europe
+Iceland,1998,73.069,Europe
+Iceland,1999,76.091,Europe
+Iceland,2000,77.674,Europe
+Iceland,2001,76.712,Europe
+Iceland,2002,76.183,Europe
+Iceland,2003,75.61,Europe
+Iceland,2004,74.695,Europe
+Iceland,2005,75.159,Europe
+Iceland,2006,75.375,Europe
+Iceland,2007,75.984,Europe
+Iceland,2008,75.019,Europe
+Iceland,2009,72.06,Europe
+Iceland,2010,71.609,Europe
+Iceland,2011,71.651,Europe
+Iceland,2012,72.712,Europe
+Iceland,2013,73.698,Europe
+Iceland,2014,74.892,Europe
+Iceland,2015,76.439,Europe
+Iceland,2016,77.318,Europe
+Iceland,2017,76.754,Europe
+Iceland,2018,75.941,Europe
+Iceland,2019,74.966,Europe
+Iceland,2020,71.03,Europe
+Iceland,2021,64.882,Europe
+Iceland,2022,68.305,Europe
+Iceland,2023,68.273,Europe
+Iceland,2024,68.959,Europe
+India,1994,30.265,Asia
+India,2000,29.957,Asia
+India,2005,35.638,Asia
+India,2010,27.805,Asia
+India,2012,26.233,Asia
+India,2018,19.145,Asia
+India,2019,22.578,Asia
+India,2020,24.398,Asia
+India,2021,25.579,Asia
+India,2022,26.963,Asia
+India,2023,33.659,Asia
+India,2024,32.982,Asia
+Indonesia,1976,54.82,Asia
+Indonesia,1977,41.86,Asia
+Indonesia,1978,46.73,Asia
+Indonesia,1982,44.39,Asia
+Indonesia,1986,51.75,Asia
+Indonesia,1988,52.77,Asia
+Indonesia,1989,52.25,Asia
+Indonesia,1990,49.191,Asia
+Indonesia,1991,48.123,Asia
+Indonesia,1992,48.942,Asia
+Indonesia,1993,48.031,Asia
+Indonesia,1994,48.197,Asia
+Indonesia,1996,47.746,Asia
+Indonesia,1997,47.108,Asia
+Indonesia,1998,48.024,Asia
+Indonesia,1999,47.641,Asia
+Indonesia,2000,48.223,Asia
+Indonesia,2001,46.313,Asia
+Indonesia,2002,44.239,Asia
+Indonesia,2003,43.827,Asia
+Indonesia,2004,42.868,Asia
+Indonesia,2005,41.293,Asia
+Indonesia,2006,41.657,Asia
+Indonesia,2007,44.835,Asia
+Indonesia,2008,46.307,Asia
+Indonesia,2009,46.941,Asia
+Indonesia,2010,47.71,Asia
+Indonesia,2011,48.128,Asia
+Indonesia,2012,49.01,Asia
+Indonesia,2013,48.535,Asia
+Indonesia,2014,48.659,Asia
+Indonesia,2015,48.508,Asia
+Indonesia,2016,48.966,Asia
+Indonesia,2017,50.12,Asia
+Indonesia,2018,50.886,Asia
+Indonesia,2019,52.113,Asia
+Indonesia,2020,51.171,Asia
+Indonesia,2021,50.404,Asia
+Indonesia,2022,50.843,Asia
+Indonesia,2023,51.741,Asia
+Iran,1986,6.1,Asia
+Iran,1991,6.6,Asia
+Iran,1996,9.86,Asia
+Iran,2005,15.479,Asia
+Iran,2006,15.142,Asia
+Iran,2007,14.339,Asia
+Iran,2008,12.333,Asia
+Iran,2009,13.108,Asia
+Iran,2010,12.094,Asia
+Iran,2011,10.853,Asia
+Iran,2012,11.931,Asia
+Iran,2013,10.747,Asia
+Iran,2014,10.473,Asia
+Iran,2015,11.603,Asia
+Iran,2016,12.88,Asia
+Iran,2017,13.933,Asia
+Iran,2018,14.204,Asia
+Iran,2019,14.0,Asia
+Iran,2020,11.702,Asia
+Iran,2021,11.128,Asia
+Iran,2022,11.428,Asia
+Iran,2023,12.077,Asia
+Iran,2024,12.093,Asia
+Iraq,2007,11.307,Asia
+Iraq,2012,10.423,Asia
+Iraq,2014,10.63,Asia
+Iraq,2016,11.31,Asia
+Iraq,2017,7.72,Asia
+Iraq,2021,7.719,Asia
+Ireland,1983,28.78,Europe
+Ireland,1984,27.668,Europe
+Ireland,1985,26.896,Europe
+Ireland,1986,27.247,Europe
+Ireland,1987,28.264,Europe
+Ireland,1988,28.048,Europe
+Ireland,1989,28.873,Europe
+Ireland,1990,30.078,Europe
+Ireland,1991,30.062,Europe
+Ireland,1992,31.189,Europe
+Ireland,1993,32.457,Europe
+Ireland,1994,33.702,Europe
+Ireland,1995,35.114,Europe
+Ireland,1996,36.662,Europe
+Ireland,1997,38.338,Europe
+Ireland,1998,40.706,Europe
+Ireland,1999,43.333,Europe
+Ireland,2000,45.14,Europe
+Ireland,2001,45.876,Europe
+Ireland,2002,46.955,Europe
+Ireland,2003,47.168,Europe
+Ireland,2004,47.539,Europe
+Ireland,2005,49.444,Europe
+Ireland,2006,50.439,Europe
+Ireland,2007,54.166,Europe
+Ireland,2008,53.586,Europe
+Ireland,2009,50.774,Europe
+Ireland,2010,48.946,Europe
+Ireland,2011,48.094,Europe
+Ireland,2012,47.781,Europe
+Ireland,2013,48.408,Europe
+Ireland,2014,48.954,Europe
+Ireland,2015,49.964,Europe
+Ireland,2016,51.363,Europe
+Ireland,2017,52.147,Europe
+Ireland,2018,52.849,Europe
+Ireland,2019,53.61,Europe
+Ireland,2020,51.983,Europe
+Ireland,2021,54.298,Europe
+Ireland,2022,56.637,Europe
+Ireland,2023,58.05,Europe
+Ireland,2024,58.344,Europe
+Isle of Man,1991,44.97,Europe
+Isle of Man,1996,48.49,Europe
+Isle of Man,2001,54.87,Europe
+Isle of Man,2006,55.11,Europe
+Isle of Man,2011,55.901,Europe
+Isle of Man,2016,78.28,Europe
+Israel,1976,30.45,Asia
+Israel,1980,33.56,Asia
+Israel,1981,33.84,Asia
+Israel,1982,33.94,Asia
+Israel,1983,34.65,Asia
+Israel,1984,34.92,Asia
+Israel,1985,34.43,Asia
+Israel,1986,35.46,Asia
+Israel,1987,36.05,Asia
+Israel,1988,37.0,Asia
+Israel,1989,37.06,Asia
+Israel,1990,40.17,Asia
+Israel,1991,39.56,Asia
+Israel,1992,40.39,Asia
+Israel,1993,42.21,Asia
+Israel,1994,44.71,Asia
+Israel,1995,41.724,Asia
+Israel,1996,42.028,Asia
+Israel,1997,41.816,Asia
+Israel,1998,42.017,Asia
+Israel,1999,42.837,Asia
+Israel,2000,43.735,Asia
+Israel,2001,43.437,Asia
+Israel,2002,43.239,Asia
+Israel,2003,43.547,Asia
+Israel,2004,43.929,Asia
+Israel,2005,45.266,Asia
+Israel,2006,45.88,Asia
+Israel,2007,47.008,Asia
+Israel,2008,47.982,Asia
+Israel,2009,48.385,Asia
+Israel,2010,49.32,Asia
+Israel,2011,49.688,Asia
+Israel,2012,55.293,Asia
+Israel,2013,55.573,Asia
+Israel,2014,56.689,Asia
+Israel,2015,56.958,Asia
+Israel,2016,57.508,Asia
+Israel,2017,57.759,Asia
+Israel,2018,58.532,Asia
+Israel,2019,58.321,Asia
+Israel,2020,57.074,Asia
+Israel,2021,56.902,Asia
+Israel,2022,58.957,Asia
+Israel,2023,59.416,Asia
+Israel,2024,58.99,Asia
+Italy,1977,27.47,Europe
+Italy,1978,27.35,Europe
+Italy,1979,27.77,Europe
+Italy,1980,28.3,Europe
+Italy,1982,28.0,Europe
+Italy,1983,28.181,Europe
+Italy,1984,27.831,Europe
+Italy,1985,28.013,Europe
+Italy,1986,28.345,Europe
+Italy,1987,28.48,Europe
+Italy,1988,28.671,Europe
+Italy,1989,29.042,Europe
+Italy,1990,29.495,Europe
+Italy,1991,30.337,Europe
+Italy,1992,29.302,Europe
+Italy,1993,28.579,Europe
+Italy,1994,28.387,Europe
+Italy,1995,28.144,Europe
+Italy,1996,28.462,Europe
+Italy,1997,28.579,Europe
+Italy,1998,28.935,Europe
+Italy,1999,29.621,Europe
+Italy,2000,30.371,Europe
+Italy,2001,31.483,Europe
+Italy,2002,32.124,Europe
+Italy,2003,32.869,Europe
+Italy,2004,34.522,Europe
+Italy,2005,34.243,Europe
+Italy,2006,34.841,Europe
+Italy,2007,34.967,Europe
+Italy,2008,35.381,Europe
+Italy,2009,34.703,Europe
+Italy,2010,34.504,Europe
+Italy,2011,34.734,Europe
+Italy,2012,35.016,Europe
+Italy,2013,34.493,Europe
+Italy,2014,34.581,Europe
+Italy,2015,34.724,Europe
+Italy,2016,35.283,Europe
+Italy,2017,35.864,Europe
+Italy,2018,36.248,Europe
+Italy,2019,36.661,Europe
+Italy,2020,35.684,Europe
+Italy,2021,35.848,Europe
+Italy,2022,36.886,Europe
+Italy,2023,37.868,Europe
+Italy,2024,38.437,Europe
+Jamaica,1995,47.87,North America
+Jamaica,1996,46.61,North America
+Jamaica,1997,45.34,North America
+Jamaica,1999,42.89,North America
+Jamaica,2001,42.47,North America
+Jamaica,2007,48.9,North America
+Jamaica,2008,50.583,North America
+Jamaica,2009,48.746,North America
+Jamaica,2010,47.112,North America
+Jamaica,2011,46.924,North America
+Jamaica,2012,46.697,North America
+Jamaica,2013,46.247,North America
+Jamaica,2014,46.918,North America
+Jamaica,2015,46.202,North America
+Jamaica,2016,49.682,North America
+Jamaica,2017,51.347,North America
+Jamaica,2018,52.357,North America
+Jamaica,2019,53.883,North America
+Jamaica,2020,51.256,North America
+Jamaica,2021,52.487,North America
+Jamaica,2022,55.38,North America
+Jamaica,2023,58.2,North America
+Japan,1960,53.62,Asia
+Japan,1961,53.517,Asia
+Japan,1962,52.609,Asia
+Japan,1963,51.298,Asia
+Japan,1964,50.449,Asia
+Japan,1965,49.973,Asia
+Japan,1966,50.17,Asia
+Japan,1967,50.437,Asia
+Japan,1968,50.076,Asia
+Japan,1969,49.563,Asia
+Japan,1970,49.335,Asia
+Japan,1971,48.247,Asia
+Japan,1972,47.123,Asia
+Japan,1973,47.634,Asia
+Japan,1974,45.926,Asia
+Japan,1975,44.959,Asia
+Japan,1976,44.991,Asia
+Japan,1977,45.809,Asia
+Japan,1978,46.423,Asia
+Japan,1979,46.671,Asia
+Japan,1980,46.657,Asia
+Japan,1981,46.655,Asia
+Japan,1982,46.938,Asia
+Japan,1983,47.682,Asia
+Japan,1984,47.502,Asia
+Japan,1985,47.378,Asia
+Japan,1986,47.249,Asia
+Japan,1987,47.247,Asia
+Japan,1988,47.598,Asia
+Japan,1989,48.32,Asia
+Japan,1990,49.194,Asia
+Japan,1991,49.74,Asia
+Japan,1992,49.706,Asia
+Japan,1993,49.06,Asia
+Japan,1994,48.754,Asia
+Japan,1995,48.417,Asia
+Japan,1996,48.377,Asia
+Japan,1997,48.667,Asia
+Japan,1998,48.174,Asia
+Japan,1999,47.459,Asia
+Japan,2000,47.058,Asia
+Japan,2001,46.819,Asia
+Japan,2002,46.054,Asia
+Japan,2003,45.888,Asia
+Japan,2004,46.116,Asia
+Japan,2005,46.327,Asia
+Japan,2006,46.58,Asia
+Japan,2007,46.626,Asia
+Japan,2008,46.554,Asia
+Japan,2009,46.179,Asia
+Japan,2010,46.172,Asia
+Japan,2011,46.15,Asia
+Japan,2012,46.14,Asia
+Japan,2013,47.001,Asia
+Japan,2014,47.573,Asia
+Japan,2015,47.933,Asia
+Japan,2016,48.836,Asia
+Japan,2017,49.722,Asia
+Japan,2018,51.24,Asia
+Japan,2019,52.119,Asia
+Japan,2020,51.778,Asia
+Japan,2021,52.15,Asia
+Japan,2022,52.931,Asia
+Japan,2023,53.596,Asia
+Japan,2024,54.271,Asia
+Jordan,1999,9.4,Asia
+Jordan,2000,9.7,Asia
+Jordan,2001,9.3,Asia
+Jordan,2002,9.6,Asia
+Jordan,2003,8.9,Asia
+Jordan,2004,8.7,Asia
+Jordan,2005,8.7,Asia
+Jordan,2006,8.9,Asia
+Jordan,2007,11.0,Asia
+Jordan,2008,10.8,Asia
+Jordan,2009,11.3,Asia
+Jordan,2010,11.5,Asia
+Jordan,2011,11.6,Asia
+Jordan,2012,11.3,Asia
+Jordan,2013,10.3,Asia
+Jordan,2014,10.0,Asia
+Jordan,2017,12.313,Asia
+Jordan,2018,11.078,Asia
+Jordan,2019,10.157,Asia
+Jordan,2020,10.949,Asia
+Jordan,2021,10.189,Asia
+Jordan,2022,10.046,Asia
+Jordan,2023,12.124,Asia
+Kazakhstan,2002,57.64,Asia
+Kazakhstan,2003,58.24,Asia
+Kazakhstan,2004,58.38,Asia
+Kazakhstan,2008,61.38,Asia
+Kazakhstan,2020,60.3,Asia
+Kazakhstan,2022,94.5,Asia
+Kenya,1999,61.044,Africa
+Kenya,2005,50.883,Africa
+Kenya,2016,69.36,Africa
+Kenya,2019,59.591,Africa
+Kenya,2021,59.358,Africa
+Kenya,2022,50.523,Africa
+Kiribati,2000,12.93,Oceania
+Kiribati,2005,16.65,Oceania
+Kiribati,2010,34.45,Oceania
+Kiribati,2015,31.681,Oceania
+Kiribati,2019,26.197,Oceania
+Kiribati,2020,33.781,Oceania
+Kiribati,2023,45.029,Oceania
+Kosovo,2000,24.364,Europe
+Kosovo,2002,8.8,Europe
+Kosovo,2003,8.3,Europe
+Kosovo,2004,9.9,Europe
+Kosovo,2005,11.7,Europe
+Kosovo,2006,11.8,Europe
+Kosovo,2007,12.7,Europe
+Kosovo,2008,10.5,Europe
+Kosovo,2009,11.1,Europe
+Kosovo,2012,9.67,Europe
+Kosovo,2013,11.601,Europe
+Kosovo,2014,11.121,Europe
+Kosovo,2015,10.167,Europe
+Kosovo,2016,11.118,Europe
+Kosovo,2017,10.932,Europe
+Kosovo,2018,11.454,Europe
+Kosovo,2019,12.181,Europe
+Kosovo,2020,12.314,Europe
+Kosovo,2021,14.446,Europe
+Kosovo,2022,16.289,Europe
+Kosovo,2023,17.458,Europe
+Kosovo,2024,18.387,Europe
+Kuwait,1983,23.73,Asia
+Kuwait,1988,33.53,Asia
+Kuwait,1997,33.04,Asia
+Kuwait,2003,45.63,Asia
+Kuwait,2005,45.03,Asia
+Kuwait,2006,53.9,Asia
+Kuwait,2007,55.1,Asia
+Kuwait,2009,54.06,Asia
+Kuwait,2010,57.8,Asia
+Kuwait,2015,54.5,Asia
+Kuwait,2016,46.98,Asia
+Kyrgyzstan,2002,47.4,Asia
+Kyrgyzstan,2009,47.9,Asia
+Kyrgyzstan,2010,46.312,Asia
+Kyrgyzstan,2011,47.503,Asia
+Kyrgyzstan,2012,46.56,Asia
+Kyrgyzstan,2013,42.924,Asia
+Kyrgyzstan,2014,44.727,Asia
+Kyrgyzstan,2015,45.13,Asia
+Kyrgyzstan,2016,44.055,Asia
+Kyrgyzstan,2017,40.993,Asia
+Kyrgyzstan,2018,41.812,Asia
+Kyrgyzstan,2019,41.238,Asia
+Kyrgyzstan,2020,40.768,Asia
+Kyrgyzstan,2021,41.243,Asia
+Kyrgyzstan,2022,42.434,Asia
+Kyrgyzstan,2023,41.675,Asia
+Laos,1995,69.5,Asia
+Laos,2003,92.89,Asia
+Laos,2005,65.4,Asia
+Laos,2010,76.152,Asia
+Laos,2015,75.563,Asia
+Laos,2017,54.553,Asia
+Laos,2022,60.919,Asia
+Latvia,1998,44.677,Europe
+Latvia,1999,43.243,Europe
+Latvia,2000,42.46,Europe
+Latvia,2001,43.958,Europe
+Latvia,2002,44.833,Europe
+Latvia,2003,44.739,Europe
+Latvia,2004,44.52,Europe
+Latvia,2005,45.634,Europe
+Latvia,2006,48.711,Europe
+Latvia,2007,50.159,Europe
+Latvia,2008,51.11,Europe
+Latvia,2009,46.821,Europe
+Latvia,2010,45.128,Europe
+Latvia,2011,45.742,Europe
+Latvia,2012,46.758,Europe
+Latvia,2013,48.016,Europe
+Latvia,2014,48.175,Europe
+Latvia,2015,49.443,Europe
+Latvia,2016,50.367,Europe
+Latvia,2017,50.946,Europe
+Latvia,2018,52.226,Europe
+Latvia,2019,52.66,Europe
+Latvia,2020,52.068,Europe
+Latvia,2021,50.77,Europe
+Latvia,2022,52.546,Europe
+Latvia,2023,52.697,Europe
+Latvia,2024,52.677,Europe
+Lebanon,1997,18.8,Asia
+Lebanon,2004,18.43,Asia
+Lebanon,2007,18.98,Asia
+Lebanon,2019,25.15,Asia
+Lesotho,1986,27.3,Africa
+Lesotho,1997,24.8,Africa
+Lesotho,1999,48.31,Africa
+Lesotho,2008,24.53,Africa
+Lesotho,2013,41.73,Africa
+Lesotho,2019,39.579,Africa
+Lesotho,2024,45.005,Africa
+Liberia,2007,65.34,Africa
+Liberia,2010,53.442,Africa
+Liberia,2014,69.992,Africa
+Liberia,2016,70.455,Africa
+Liberia,2017,41.173,Africa
+Libya,2012,25.3,Africa
+Liechtenstein,2000,50.58,Europe
+Liechtenstein,2001,50.31,Europe
+Liechtenstein,2002,49.42,Europe
+Liechtenstein,2003,49.5,Europe
+Liechtenstein,2004,49.45,Europe
+Liechtenstein,2005,49.35,Europe
+Liechtenstein,2006,49.82,Europe
+Liechtenstein,2007,50.9,Europe
+Liechtenstein,2008,51.34,Europe
+Liechtenstein,2009,50.89,Europe
+Liechtenstein,2010,50.77,Europe
+Liechtenstein,2011,52.93,Europe
+Liechtenstein,2012,52.39,Europe
+Liechtenstein,2013,51.9,Europe
+Liechtenstein,2014,51.78,Europe
+Liechtenstein,2015,52.08,Europe
+Liechtenstein,2016,51.9,Europe
+Liechtenstein,2017,52.1,Europe
+Lithuania,1997,46.4,Europe
+Lithuania,1998,47.105,Europe
+Lithuania,1999,48.48,Europe
+Lithuania,2000,47.492,Europe
+Lithuania,2001,46.017,Europe
+Lithuania,2002,45.888,Europe
+Lithuania,2003,47.769,Europe
+Lithuania,2004,45.778,Europe
+Lithuania,2005,46.431,Europe
+Lithuania,2006,47.38,Europe
+Lithuania,2007,48.026,Europe
+Lithuania,2008,47.672,Europe
+Lithuania,2009,46.562,Europe
+Lithuania,2010,44.905,Europe
+Lithuania,2011,45.9,Europe
+Lithuania,2012,47.042,Europe
+Lithuania,2013,47.4,Europe
+Lithuania,2014,48.911,Europe
+Lithuania,2015,49.999,Europe
+Lithuania,2016,51.948,Europe
+Lithuania,2017,52.664,Europe
+Lithuania,2018,53.468,Europe
+Lithuania,2019,54.123,Europe
+Lithuania,2020,52.934,Europe
+Lithuania,2021,53.556,Europe
+Lithuania,2022,55.606,Europe
+Lithuania,2023,54.762,Europe
+Lithuania,2024,54.708,Europe
+Luxembourg,1983,31.338,Europe
+Luxembourg,1984,31.885,Europe
+Luxembourg,1985,33.417,Europe
+Luxembourg,1986,33.379,Europe
+Luxembourg,1987,34.276,Europe
+Luxembourg,1988,33.333,Europe
+Luxembourg,1989,33.703,Europe
+Luxembourg,1990,32.809,Europe
+Luxembourg,1991,35.118,Europe
+Luxembourg,1992,37.975,Europe
+Luxembourg,1993,36.386,Europe
+Luxembourg,1994,36.713,Europe
+Luxembourg,1995,34.292,Europe
+Luxembourg,1996,35.301,Europe
+Luxembourg,1997,36.752,Europe
+Luxembourg,1998,36.903,Europe
+Luxembourg,1999,39.364,Europe
+Luxembourg,2000,40.072,Europe
+Luxembourg,2001,41.466,Europe
+Luxembourg,2002,41.931,Europe
+Luxembourg,2003,41.601,Europe
+Luxembourg,2004,42.188,Europe
+Luxembourg,2005,43.65,Europe
+Luxembourg,2006,46.304,Europe
+Luxembourg,2007,47.998,Europe
+Luxembourg,2008,45.159,Europe
+Luxembourg,2009,46.757,Europe
+Luxembourg,2010,47.081,Europe
+Luxembourg,2011,47.03,Europe
+Luxembourg,2012,48.993,Europe
+Luxembourg,2013,49.148,Europe
+Luxembourg,2014,49.948,Europe
+Luxembourg,2015,51.288,Europe
+Luxembourg,2016,50.909,Europe
+Luxembourg,2017,51.943,Europe
+Luxembourg,2018,52.52,Europe
+Luxembourg,2019,52.735,Europe
+Luxembourg,2020,53.025,Europe
+Luxembourg,2021,54.531,Europe
+Luxembourg,2022,55.23,Europe
+Luxembourg,2023,55.064,Europe
+Luxembourg,2024,55.296,Europe
+Macao,1997,52.52,Asia
+Macao,1998,51.85,Asia
+Macao,2000,54.05,Asia
+Macao,2003,51.47,Asia
+Macao,2004,52.94,Asia
+Macao,2005,54.62,Asia
+Macao,2006,56.67,Asia
+Macao,2007,60.98,Asia
+Macao,2008,62.45,Asia
+Macao,2009,64.51,Asia
+Macao,2010,64.71,Asia
+Macao,2011,66.01,Asia
+Macao,2012,65.66,Asia
+Macao,2013,66.57,Asia
+Macao,2014,67.19,Asia
+Macao,2015,66.96,Asia
+Macao,2016,66.33,Asia
+Madagascar,2001,74.372,Africa
+Madagascar,2003,83.8,Africa
+Madagascar,2005,90.77,Africa
+Madagascar,2010,59.4,Africa
+Madagascar,2012,90.739,Africa
+Madagascar,2015,82.081,Africa
+Madagascar,2022,66.499,Africa
+Malawi,1983,90.07,Africa
+Malawi,1987,63.7,Africa
+Malawi,1998,77.91,Africa
+Malawi,2004,83.3,Africa
+Malawi,2005,77.485,Africa
+Malawi,2011,67.522,Africa
+Malawi,2013,68.531,Africa
+Malawi,2017,56.281,Africa
+Malawi,2020,62.56,Africa
+Malawi,2024,36.733,Africa
+Malaysia,1970,33.279,Asia
+Malaysia,1980,35.96,Asia
+Malaysia,1982,42.44,Asia
+Malaysia,1983,43.59,Asia
+Malaysia,1984,42.36,Asia
+Malaysia,1985,42.82,Asia
+Malaysia,1986,42.63,Asia
+Malaysia,1987,43.59,Asia
+Malaysia,1988,43.74,Asia
+Malaysia,1989,43.69,Asia
+Malaysia,1990,45.17,Asia
+Malaysia,1991,35.446,Asia
+Malaysia,1992,44.97,Asia
+Malaysia,1993,44.29,Asia
+Malaysia,1995,42.99,Asia
+Malaysia,1996,45.54,Asia
+Malaysia,1997,44.65,Asia
+Malaysia,1998,42.91,Asia
+Malaysia,1999,43.2,Asia
+Malaysia,2000,46.11,Asia
+Malaysia,2001,45.05,Asia
+Malaysia,2002,44.93,Asia
+Malaysia,2003,45.99,Asia
+Malaysia,2004,45.44,Asia
+Malaysia,2005,44.22,Asia
+Malaysia,2011,46.43,Asia
+Malaysia,2014,51.95,Asia
+Malaysia,2015,52.27,Asia
+Malaysia,2016,52.18,Asia
+Malaysia,2017,52.8,Asia
+Malaysia,2018,53.23,Asia
+Malaysia,2019,53.72,Asia
+Malaysia,2020,52.75,Asia
+Malaysia,2021,52.81,Asia
+Malaysia,2022,53.5,Asia
+Maldives,1990,20.26,Asia
+Maldives,1995,27.93,Asia
+Maldives,2000,36.83,Asia
+Maldives,2009,32.937,Asia
+Maldives,2010,28.8,Asia
+Maldives,2014,45.414,Asia
+Maldives,2016,39.931,Asia
+Maldives,2019,48.615,Asia
+Mali,1997,23.9,Africa
+Mali,2004,32.78,Africa
+Mali,2006,60.8,Africa
+Mali,2007,67.43,Africa
+Mali,2009,38.26,Africa
+Mali,2010,44.78,Africa
+Mali,2013,65.33,Africa
+Mali,2014,56.894,Africa
+Mali,2015,56.364,Africa
+Mali,2016,49.298,Africa
+Mali,2017,53.684,Africa
+Mali,2018,50.795,Africa
+Mali,2019,37.073,Africa
+Mali,2020,49.714,Africa
+Mali,2022,47.065,Africa
+Mali,2023,45.3,Africa
+Malta,2000,27.769,Europe
+Malta,2001,27.172,Europe
+Malta,2002,28.394,Europe
+Malta,2003,27.737,Europe
+Malta,2004,26.224,Europe
+Malta,2005,27.751,Europe
+Malta,2006,27.911,Europe
+Malta,2007,29.789,Europe
+Malta,2008,31.185,Europe
+Malta,2009,33.955,Europe
+Malta,2010,35.0,Europe
+Malta,2011,36.407,Europe
+Malta,2012,39.558,Europe
+Malta,2013,42.286,Europe
+Malta,2014,44.475,Europe
+Malta,2015,45.151,Europe
+Malta,2016,46.996,Europe
+Malta,2017,49.055,Europe
+Malta,2018,51.791,Europe
+Malta,2019,52.431,Europe
+Malta,2020,54.184,Europe
+Malta,2021,56.613,Europe
+Malta,2022,60.711,Europe
+Malta,2023,61.412,Europe
+Malta,2024,56.783,Europe
+Marshall Islands,1980,26.47,Oceania
+Marshall Islands,1999,22.22,Oceania
+Marshall Islands,2011,27.74,Oceania
+Marshall Islands,2019,26.707,Oceania
+Marshall Islands,2021,33.059,Oceania
+Mauritania,1988,41.02,Africa
+Mauritania,2012,24.557,Africa
+Mauritania,2017,24.105,Africa
+Mauritania,2019,25.359,Africa
+Mauritius,1995,33.57,Africa
+Mauritius,1996,33.5,Africa
+Mauritius,1997,33.8,Africa
+Mauritius,1998,34.9,Africa
+Mauritius,1999,35.1,Africa
+Mauritius,2001,32.503,Africa
+Mauritius,2002,33.922,Africa
+Mauritius,2003,37.854,Africa
+Mauritius,2004,34.964,Africa
+Mauritius,2005,34.986,Africa
+Mauritius,2006,35.327,Africa
+Mauritius,2007,34.907,Africa
+Mauritius,2008,36.421,Africa
+Mauritius,2009,36.959,Africa
+Mauritius,2010,37.985,Africa
+Mauritius,2011,37.606,Africa
+Mauritius,2012,37.891,Africa
+Mauritius,2013,39.833,Africa
+Mauritius,2014,40.168,Africa
+Mauritius,2015,41.246,Africa
+Mauritius,2016,40.434,Africa
+Mauritius,2017,40.806,Africa
+Mauritius,2018,40.889,Africa
+Mauritius,2019,41.487,Africa
+Mauritius,2020,52.351,Africa
+Mauritius,2021,36.861,Africa
+Mauritius,2022,38.633,Africa
+Mauritius,2023,43.375,Africa
+Mauritius,2024,44.19,Africa
+Mexico,1991,32.529,North America
+Mexico,1992,33.407,North America
+Mexico,1993,34.347,North America
+Mexico,1994,34.569,North America
+Mexico,1995,34.41,North America
+Mexico,1996,35.052,North America
+Mexico,1997,37.135,North America
+Mexico,1998,37.417,North America
+Mexico,1999,37.045,North America
+Mexico,2000,37.607,North America
+Mexico,2001,36.787,North America
+Mexico,2002,36.68,North America
+Mexico,2003,37.042,North America
+Mexico,2004,37.83,North America
+Mexico,2005,39.309,North America
+Mexico,2006,40.468,North America
+Mexico,2007,40.743,North America
+Mexico,2008,40.564,North America
+Mexico,2009,40.473,North America
+Mexico,2010,40.311,North America
+Mexico,2011,40.702,North America
+Mexico,2012,41.763,North America
+Mexico,2013,41.763,North America
+Mexico,2014,41.03,North America
+Mexico,2015,41.493,North America
+Mexico,2016,41.787,North America
+Mexico,2017,41.507,North America
+Mexico,2018,42.063,North America
+Mexico,2019,43.194,North America
+Mexico,2020,39.692,North America
+Mexico,2021,42.509,North America
+Mexico,2022,44.334,North America
+Mexico,2023,45.708,North America
+Mexico,2024,45.789,North America
+Micronesia (country),2014,39.781,Oceania
+Moldova,2000,52.233,Europe
+Moldova,2001,51.429,Europe
+Moldova,2002,51.707,Europe
+Moldova,2003,53.237,Europe
+Moldova,2004,51.947,Europe
+Moldova,2005,52.51,Europe
+Moldova,2006,55.532,Europe
+Moldova,2007,57.718,Europe
+Moldova,2008,58.198,Europe
+Moldova,2009,58.514,Europe
+Moldova,2010,61.289,Europe
+Moldova,2011,62.969,Europe
+Moldova,2012,64.216,Europe
+Moldova,2013,64.609,Europe
+Moldova,2014,68.445,Europe
+Moldova,2015,68.464,Europe
+Moldova,2016,68.231,Europe
+Moldova,2017,66.498,Europe
+Moldova,2018,65.689,Europe
+Moldova,2019,67.504,Europe
+Moldova,2020,67.375,Europe
+Moldova,2021,70.24,Europe
+Moldova,2022,71.008,Europe
+Moldova,2023,69.186,Europe
+Moldova,2024,71.29,Europe
+Monaco,2016,39.22,Europe
+Mongolia,1998,51.82,Asia
+Mongolia,2000,100.0,Asia
+Mongolia,2002,34.71,Asia
+Mongolia,2003,52.475,Asia
+Mongolia,2006,51.693,Asia
+Mongolia,2007,51.7,Asia
+Mongolia,2008,51.272,Asia
+Mongolia,2009,50.531,Asia
+Mongolia,2010,51.058,Asia
+Mongolia,2011,52.595,Asia
+Mongolia,2012,53.715,Asia
+Mongolia,2013,51.596,Asia
+Mongolia,2014,52.097,Asia
+Mongolia,2015,51.728,Asia
+Mongolia,2016,49.804,Asia
+Mongolia,2017,50.902,Asia
+Mongolia,2018,49.636,Asia
+Mongolia,2019,53.622,Asia
+Mongolia,2020,52.605,Asia
+Mongolia,2021,49.546,Asia
+Mongolia,2022,52.339,Asia
+Mongolia,2023,50.444,Asia
+Mongolia,2024,50.996,Asia
+Montenegro,2007,34.8,Europe
+Montenegro,2008,36.1,Europe
+Montenegro,2009,34.4,Europe
+Montenegro,2010,33.436,Europe
+Montenegro,2011,33.654,Europe
+Montenegro,2012,34.623,Europe
+Montenegro,2013,35.413,Europe
+Montenegro,2014,37.795,Europe
+Montenegro,2015,39.396,Europe
+Montenegro,2016,39.447,Europe
+Montenegro,2017,39.413,Europe
+Montenegro,2018,40.823,Europe
+Montenegro,2019,42.079,Europe
+Montenegro,2020,37.871,Europe
+Montenegro,2021,37.376,Europe
+Montenegro,2022,45.439,Europe
+Montenegro,2023,49.594,Europe
+Morocco,1982,14.776,Africa
+Morocco,1990,20.95,Africa
+Morocco,1994,14.836,Africa
+Morocco,1995,21.86,Africa
+Morocco,1998,17.25,Africa
+Morocco,1999,25.98,Africa
+Morocco,2000,25.3,Africa
+Morocco,2001,22.05,Africa
+Morocco,2002,21.62,Africa
+Morocco,2003,23.48,Africa
+Morocco,2004,25.11,Africa
+Morocco,2005,25.0,Africa
+Morocco,2006,18.55,Africa
+Morocco,2007,25.6,Africa
+Morocco,2008,24.8,Africa
+Morocco,2009,17.48,Africa
+Morocco,2010,23.43,Africa
+Morocco,2011,22.88,Africa
+Morocco,2012,22.28,Africa
+Morocco,2013,22.71,Africa
+Morocco,2014,22.65,Africa
+Morocco,2015,22.21,Africa
+Morocco,2016,21.19,Africa
+Morocco,2021,17.4,Africa
+Morocco,2022,16.4,Africa
+Mozambique,2015,75.276,Africa
+Mozambique,2022,71.458,Africa
+Myanmar,2014,45.233,Asia
+Myanmar,2015,51.14,Asia
+Myanmar,2017,47.648,Asia
+Myanmar,2018,48.809,Asia
+Myanmar,2019,46.917,Asia
+Myanmar,2020,44.66,Asia
+Namibia,1991,33.5,Africa
+Namibia,1994,37.96,Africa
+Namibia,1997,37.1,Africa
+Namibia,2000,37.4,Africa
+Namibia,2001,31.6,Africa
+Namibia,2004,30.64,Africa
+Namibia,2008,28.4,Africa
+Namibia,2010,41.899,Africa
+Namibia,2012,43.063,Africa
+Namibia,2013,46.531,Africa
+Namibia,2014,45.555,Africa
+Namibia,2016,41.725,Africa
+Namibia,2018,45.114,Africa
+Nauru,2006,33.299,Oceania
+Nauru,2013,46.072,Oceania
+Nauru,2021,53.816,Oceania
+Nepal,1996,63.7,Asia
+Nepal,1999,80.51,Asia
+Nepal,2003,93.0,Asia
+Nepal,2008,77.708,Asia
+Nepal,2013,74.9,Asia
+Nepal,2014,76.4,Asia
+Nepal,2015,70.1107142857143,Asia
+Nepal,2017,24.557,Asia
+Netherlands,1977,25.45,Europe
+Netherlands,1979,26.41,Europe
+Netherlands,1980,27.52,Europe
+Netherlands,1981,28.74,Europe
+Netherlands,1982,28.76,Europe
+Netherlands,1983,29.34,Europe
+Netherlands,1985,30.484,Europe
+Netherlands,1986,29.77,Europe
+Netherlands,1987,35.667,Europe
+Netherlands,1988,36.514,Europe
+Netherlands,1989,37.264,Europe
+Netherlands,1990,39.109,Europe
+Netherlands,1991,40.356,Europe
+Netherlands,1992,42.512,Europe
+Netherlands,1993,42.96,Europe
+Netherlands,1994,43.855,Europe
+Netherlands,1995,44.12,Europe
+Netherlands,1996,45.291,Europe
+Netherlands,1997,47.022,Europe
+Netherlands,1998,48.477,Europe
+Netherlands,1999,50.474,Europe
+Netherlands,2000,52.268,Europe
+Netherlands,2001,53.716,Europe
+Netherlands,2002,54.266,Europe
+Netherlands,2003,54.332,Europe
+Netherlands,2004,54.06,Europe
+Netherlands,2005,51.773,Europe
+Netherlands,2006,52.662,Europe
+Netherlands,2007,54.405,Europe
+Netherlands,2008,55.664,Europe
+Netherlands,2009,55.891,Europe
+Netherlands,2010,55.45,Europe
+Netherlands,2011,55.592,Europe
+Netherlands,2012,55.608,Europe
+Netherlands,2013,54.905,Europe
+Netherlands,2014,53.917,Europe
+Netherlands,2015,54.513,Europe
+Netherlands,2016,54.912,Europe
+Netherlands,2017,55.698,Europe
+Netherlands,2018,56.771,Europe
+Netherlands,2019,57.822,Europe
+Netherlands,2020,57.501,Europe
+Netherlands,2021,59.984,Europe
+Netherlands,2022,61.13,Europe
+Netherlands,2023,61.692,Europe
+Netherlands,2024,61.809,Europe
+New Caledonia,1996,32.61,Oceania
+New Caledonia,2009,51.25,Oceania
+New Caledonia,2014,49.72,Oceania
+New Caledonia,2017,47.232,Oceania
+New Caledonia,2018,46.17,Oceania
+New Caledonia,2019,47.192,Oceania
+New Caledonia,2020,46.494,Oceania
+New Caledonia,2022,46.861,Oceania
+New Caledonia,2023,48.298,Oceania
+New Zealand,1986,51.956,Oceania
+New Zealand,1987,52.413,Oceania
+New Zealand,1988,51.112,Oceania
+New Zealand,1989,49.215,Oceania
+New Zealand,1990,49.954,Oceania
+New Zealand,1991,48.982,Oceania
+New Zealand,1992,48.748,Oceania
+New Zealand,1993,49.08,Oceania
+New Zealand,1994,50.738,Oceania
+New Zealand,1995,52.2,Oceania
+New Zealand,1996,53.58,Oceania
+New Zealand,1997,53.167,Oceania
+New Zealand,1998,52.636,Oceania
+New Zealand,1999,53.438,Oceania
+New Zealand,2000,53.973,Oceania
+New Zealand,2001,55.114,Oceania
+New Zealand,2002,55.767,Oceania
+New Zealand,2003,56.27,Oceania
+New Zealand,2004,57.071,Oceania
+New Zealand,2005,58.27,Oceania
+New Zealand,2006,58.717,Oceania
+New Zealand,2007,59.27,Oceania
+New Zealand,2008,59.384,Oceania
+New Zealand,2009,58.249,Oceania
+New Zealand,2010,57.603,Oceania
+New Zealand,2011,58.156,Oceania
+New Zealand,2012,57.88,Oceania
+New Zealand,2013,58.444,Oceania
+New Zealand,2014,59.502,Oceania
+New Zealand,2015,59.668,Oceania
+New Zealand,2016,61.055,Oceania
+New Zealand,2017,62.086,Oceania
+New Zealand,2018,62.787,Oceania
+New Zealand,2019,62.895,Oceania
+New Zealand,2020,61.925,Oceania
+New Zealand,2021,63.541,Oceania
+New Zealand,2022,64.54,Oceania
+New Zealand,2023,64.888,Oceania
+New Zealand,2024,63.749,Oceania
+Nicaragua,2001,42.8,North America
+Nicaragua,2002,41.5,North America
+Nicaragua,2003,43.19,North America
+Nicaragua,2004,42.27,North America
+Nicaragua,2005,43.88,North America
+Nicaragua,2006,42.34,North America
+Nicaragua,2007,41.05,North America
+Nicaragua,2012,62.854,North America
+Nicaragua,2013,61.23,North America
+Nicaragua,2014,45.352,North America
+Niger,2001,43.89,Africa
+Niger,2005,29.29,Africa
+Niger,2011,69.04,Africa
+Niger,2012,19.504,Africa
+Niger,2014,62.698,Africa
+Niger,2017,13.89,Africa
+Niger,2019,60.955,Africa
+Niger,2022,73.153,Africa
+Nigeria,1983,35.22,Africa
+Nigeria,1986,33.48,Africa
+Nigeria,2003,47.4,Africa
+Nigeria,2011,54.798,Africa
+Nigeria,2013,54.524,Africa
+Nigeria,2019,45.634,Africa
+Nigeria,2022,72.934,Africa
+Nigeria,2023,77.459,Africa
+Nigeria,2024,77.071,Africa
+North Macedonia,1996,30.7,Europe
+North Macedonia,1997,27.9,Europe
+North Macedonia,1998,29.8,Europe
+North Macedonia,2001,30.94,Europe
+North Macedonia,2002,28.07,Europe
+North Macedonia,2003,27.65,Europe
+North Macedonia,2005,26.479,Europe
+North Macedonia,2006,26.042,Europe
+North Macedonia,2007,27.465,Europe
+North Macedonia,2008,27.917,Europe
+North Macedonia,2009,28.582,Europe
+North Macedonia,2010,27.34,Europe
+North Macedonia,2011,30.001,Europe
+North Macedonia,2012,29.955,Europe
+North Macedonia,2013,31.591,Europe
+North Macedonia,2014,31.41,Europe
+North Macedonia,2015,32.451,Europe
+North Macedonia,2016,32.602,Europe
+North Macedonia,2017,33.319,Europe
+North Macedonia,2018,34.254,Europe
+North Macedonia,2019,36.495,Europe
+North Macedonia,2020,36.82,Europe
+North Macedonia,2021,36.755,Europe
+North Macedonia,2022,37.028,Europe
+North Macedonia,2023,37.611,Europe
+North Macedonia,2024,38.23,Europe
+Northern Mariana Islands,2010,57.88,Oceania
+Norway,1980,53.97,Europe
+Norway,1981,54.87,Europe
+Norway,1982,54.76,Europe
+Norway,1983,55.44,Europe
+Norway,1984,56.26,Europe
+Norway,1985,57.65,Europe
+Norway,1986,60.71,Europe
+Norway,1987,62.12,Europe
+Norway,1988,61.58,Europe
+Norway,1989,59.48,Europe
+Norway,1990,59.39,Europe
+Norway,1991,59.09,Europe
+Norway,1992,58.94,Europe
+Norway,1993,59.04,Europe
+Norway,1994,59.68,Europe
+Norway,1995,60.452,Europe
+Norway,1996,62.577,Europe
+Norway,1997,64.348,Europe
+Norway,1998,66.393,Europe
+Norway,1999,66.999,Europe
+Norway,2000,66.947,Europe
+Norway,2001,66.985,Europe
+Norway,2002,67.59,Europe
+Norway,2003,66.375,Europe
+Norway,2004,66.376,Europe
+Norway,2005,65.644,Europe
+Norway,2006,65.976,Europe
+Norway,2007,67.705,Europe
+Norway,2008,68.963,Europe
+Norway,2009,67.902,Europe
+Norway,2010,66.638,Europe
+Norway,2011,66.581,Europe
+Norway,2012,66.635,Europe
+Norway,2013,66.152,Europe
+Norway,2014,65.977,Europe
+Norway,2015,65.438,Europe
+Norway,2016,65.011,Europe
+Norway,2017,64.569,Europe
+Norway,2018,64.766,Europe
+Norway,2019,62.332,Europe
+Norway,2020,59.416,Europe
+Norway,2021,58.214,Europe
+Norway,2022,60.254,Europe
+Norway,2023,59.981,Europe
+Norway,2024,59.583,Europe
+Oman,2000,7.62,Asia
+Oman,2008,22.86,Asia
+Oman,2010,23.84,Asia
+Oman,2016,25.679,Asia
+Oman,2017,33.49,Asia
+Oman,2018,33.03,Asia
+Oman,2019,33.38,Asia
+Oman,2020,34.98,Asia
+Oman,2021,28.9,Asia
+Pakistan,1985,10.16,Asia
+Pakistan,1986,10.99,Asia
+Pakistan,1988,12.42,Asia
+Pakistan,1989,10.1,Asia
+Pakistan,1990,12.01,Asia
+Pakistan,1991,12.3,Asia
+Pakistan,1992,14.13,Asia
+Pakistan,1993,13.65,Asia
+Pakistan,1994,13.87,Asia
+Pakistan,1995,12.06,Asia
+Pakistan,1997,14.05,Asia
+Pakistan,1998,14.51,Asia
+Pakistan,2000,13.97,Asia
+Pakistan,2002,14.72,Asia
+Pakistan,2004,16.95,Asia
+Pakistan,2005,15.678,Asia
+Pakistan,2006,19.023,Asia
+Pakistan,2007,19.423,Asia
+Pakistan,2008,19.87,Asia
+Pakistan,2009,20.973,Asia
+Pakistan,2010,21.929,Asia
+Pakistan,2011,22.232,Asia
+Pakistan,2012,20.169,Asia
+Pakistan,2013,22.101,Asia
+Pakistan,2014,22.753,Asia
+Pakistan,2015,22.742,Asia
+Pakistan,2016,21.954,Asia
+Pakistan,2018,20.865,Asia
+Pakistan,2019,22.053,Asia
+Pakistan,2020,12.377,Asia
+Pakistan,2021,22.284,Asia
+Pakistan,2025,25.391,Asia
+Palau,2000,47.247,Oceania
+Palau,2005,55.29,Oceania
+Palau,2014,54.586,Oceania
+Palau,2020,58.596,Oceania
+Palau,2023,59.501,Oceania
+Palestine,2000,11.308,Asia
+Palestine,2001,8.94,Asia
+Palestine,2002,8.676,Asia
+Palestine,2003,10.48,Asia
+Palestine,2004,10.812,Asia
+Palestine,2005,10.495,Asia
+Palestine,2006,11.57,Asia
+Palestine,2007,12.694,Asia
+Palestine,2008,11.68,Asia
+Palestine,2009,11.49,Asia
+Palestine,2010,10.845,Asia
+Palestine,2011,11.939,Asia
+Palestine,2012,11.778,Asia
+Palestine,2013,11.302,Asia
+Palestine,2014,12.028,Asia
+Palestine,2015,11.622,Asia
+Palestine,2016,10.623,Asia
+Palestine,2017,9.915,Asia
+Palestine,2018,10.075,Asia
+Palestine,2019,10.611,Asia
+Palestine,2020,9.658,Asia
+Palestine,2021,9.834,Asia
+Palestine,2022,11.081,Asia
+Palestine,2024,12.411,Asia
+Panama,1979,30.17,North America
+Panama,1983,28.66,North America
+Panama,1984,29.25,North America
+Panama,1985,30.51,North America
+Panama,1986,29.7,North America
+Panama,1988,28.23,North America
+Panama,1989,29.72,North America
+Panama,1991,29.6,North America
+Panama,1992,31.3,North America
+Panama,1993,32.42,North America
+Panama,1994,32.99,North America
+Panama,1995,33.98,North America
+Panama,1997,35.31,North America
+Panama,1998,35.66,North America
+Panama,1999,35.9,North America
+Panama,2000,34.1,North America
+Panama,2001,34.0,North America
+Panama,2002,37.06,North America
+Panama,2003,37.64,North America
+Panama,2004,38.79,North America
+Panama,2005,40.66,North America
+Panama,2006,39.99,North America
+Panama,2007,41.9,North America
+Panama,2008,43.6,North America
+Panama,2009,43.99,North America
+Panama,2010,43.496,North America
+Panama,2011,43.532,North America
+Panama,2012,45.654,North America
+Panama,2013,46.797,North America
+Panama,2014,46.826,North America
+Panama,2015,47.611,North America
+Panama,2016,47.656,North America
+Panama,2017,47.212,North America
+Panama,2018,48.823,North America
+Panama,2019,50.183,North America
+Panama,2020,40.063,North America
+Panama,2021,41.749,North America
+Panama,2022,44.826,North America
+Panama,2023,46.056,North America
+Panama,2024,45.968,North America
+Papua New Guinea,2010,47.072,Oceania
+Papua New Guinea,2022,49.541,Oceania
+Paraguay,1993,51.42,South America
+Paraguay,1994,52.33,South America
+Paraguay,1996,46.6,South America
+Paraguay,1998,45.678,South America
+Paraguay,1999,44.868,South America
+Paraguay,2001,48.785,South America
+Paraguay,2002,45.764,South America
+Paraguay,2003,47.428,South America
+Paraguay,2004,52.258,South America
+Paraguay,2005,52.271,South America
+Paraguay,2006,47.84,South America
+Paraguay,2007,50.694,South America
+Paraguay,2008,50.659,South America
+Paraguay,2009,51.522,South America
+Paraguay,2010,49.824,South America
+Paraguay,2011,51.206,South America
+Paraguay,2012,56.654,South America
+Paraguay,2013,55.026,South America
+Paraguay,2014,50.976,South America
+Paraguay,2015,52.407,South America
+Paraguay,2016,52.737,South America
+Paraguay,2017,53.394,South America
+Paraguay,2018,54.991,South America
+Paraguay,2019,55.35,South America
+Paraguay,2020,51.571,South America
+Paraguay,2021,54.055,South America
+Paraguay,2022,54.075,South America
+Paraguay,2023,54.698,South America
+Paraguay,2024,54.702,South America
+Peru,1990,42.3,South America
+Peru,1991,40.5,South America
+Peru,1992,38.3,South America
+Peru,1993,40.6,South America
+Peru,1994,41.1,South America
+Peru,1995,45.7,South America
+Peru,1997,61.152,South America
+Peru,1998,60.132,South America
+Peru,1999,60.958,South America
+Peru,2000,60.967,South America
+Peru,2001,58.475,South America
+Peru,2002,65.006,South America
+Peru,2003,59.3,South America
+Peru,2004,63.429,South America
+Peru,2005,61.056,South America
+Peru,2006,64.248,South America
+Peru,2007,66.881,South America
+Peru,2008,67.017,South America
+Peru,2009,67.574,South America
+Peru,2010,69.004,South America
+Peru,2011,68.464,South America
+Peru,2012,68.224,South America
+Peru,2013,67.371,South America
+Peru,2014,66.88,South America
+Peru,2015,65.329,South America
+Peru,2016,64.973,South America
+Peru,2017,66.632,South America
+Peru,2018,67.097,South America
+Peru,2019,67.377,South America
+Peru,2020,55.628,South America
+Peru,2021,61.173,South America
+Peru,2022,63.23,South America
+Peru,2023,61.324,South America
+Peru,2024,60.985,South America
+Philippines,1975,22.04,Asia
+Philippines,1976,20.97,Asia
+Philippines,1978,43.66,Asia
+Philippines,1983,45.85,Asia
+Philippines,1985,44.05,Asia
+Philippines,1987,43.03,Asia
+Philippines,1988,43.38,Asia
+Philippines,1989,42.48,Asia
+Philippines,1990,42.85,Asia
+Philippines,2001,44.889,Asia
+Philippines,2002,46.19,Asia
+Philippines,2003,44.427,Asia
+Philippines,2004,44.028,Asia
+Philippines,2005,44.482,Asia
+Philippines,2006,44.458,Asia
+Philippines,2007,44.684,Asia
+Philippines,2008,43.937,Asia
+Philippines,2009,44.571,Asia
+Philippines,2010,44.931,Asia
+Philippines,2011,45.641,Asia
+Philippines,2012,45.211,Asia
+Philippines,2013,45.036,Asia
+Philippines,2014,45.706,Asia
+Philippines,2015,45.423,Asia
+Philippines,2016,45.25,Asia
+Philippines,2017,42.366,Asia
+Philippines,2018,42.794,Asia
+Philippines,2019,43.864,Asia
+Philippines,2020,40.243,Asia
+Philippines,2021,41.284,Asia
+Philippines,2022,47.603,Asia
+Philippines,2023,48.554,Asia
+Poland,1992,53.125,Europe
+Poland,1993,52.134,Europe
+Poland,1996,51.823,Europe
+Poland,1997,43.673,Europe
+Poland,1998,44.053,Europe
+Poland,1999,43.147,Europe
+Poland,2000,40.723,Europe
+Poland,2001,39.706,Europe
+Poland,2002,38.46,Europe
+Poland,2003,38.168,Europe
+Poland,2004,38.241,Europe
+Poland,2005,38.557,Europe
+Poland,2006,40.043,Europe
+Poland,2007,41.983,Europe
+Poland,2008,43.472,Europe
+Poland,2009,43.712,Europe
+Poland,2010,43.485,Europe
+Poland,2011,43.456,Europe
+Poland,2012,43.52,Europe
+Poland,2013,43.25,Europe
+Poland,2014,44.154,Europe
+Poland,2015,45.099,Europe
+Poland,2016,45.798,Europe
+Poland,2017,46.513,Europe
+Poland,2018,47.038,Europe
+Poland,2019,46.858,Europe
+Poland,2020,46.761,Europe
+Poland,2021,48.922,Europe
+Poland,2022,49.73,Europe
+Poland,2023,50.523,Europe
+Poland,2024,50.568,Europe
+Portugal,1978,39.34,Europe
+Portugal,1979,40.83,Europe
+Portugal,1980,40.49,Europe
+Portugal,1981,41.84,Europe
+Portugal,1982,41.56,Europe
+Portugal,1984,44.09,Europe
+Portugal,1985,41.45,Europe
+Portugal,1986,40.229,Europe
+Portugal,1987,41.852,Europe
+Portugal,1988,42.711,Europe
+Portugal,1989,43.698,Europe
+Portugal,1990,44.441,Europe
+Portugal,1991,47.09,Europe
+Portugal,1992,47.103,Europe
+Portugal,1993,46.382,Europe
+Portugal,1994,45.722,Europe
+Portugal,1995,45.621,Europe
+Portugal,1996,45.175,Europe
+Portugal,1997,45.732,Europe
+Portugal,1998,48.943,Europe
+Portugal,1999,49.651,Europe
+Portugal,2000,50.22,Europe
+Portugal,2001,50.803,Europe
+Portugal,2002,51.197,Europe
+Portugal,2003,50.799,Europe
+Portugal,2004,50.392,Europe
+Portugal,2005,50.519,Europe
+Portugal,2006,50.593,Europe
+Portugal,2007,50.643,Europe
+Portugal,2008,50.939,Europe
+Portugal,2009,50.033,Europe
+Portugal,2010,49.238,Europe
+Portugal,2011,47.367,Europe
+Portugal,2012,46.115,Europe
+Portugal,2013,45.163,Europe
+Portugal,2014,46.019,Europe
+Portugal,2015,46.843,Europe
+Portugal,2016,47.466,Europe
+Portugal,2017,48.916,Europe
+Portugal,2018,50.282,Europe
+Portugal,2019,50.611,Europe
+Portugal,2020,49.325,Europe
+Portugal,2021,49.136,Europe
+Portugal,2022,50.287,Europe
+Portugal,2023,51.153,Europe
+Portugal,2024,51.241,Europe
+Puerto Rico,2010,29.8,North America
+Puerto Rico,2011,29.0,North America
+Puerto Rico,2012,29.5,North America
+Puerto Rico,2015,28.86,North America
+Puerto Rico,2020,33.273,North America
+Qatar,1997,33.63,Asia
+Qatar,2004,39.02,Asia
+Qatar,2007,48.04,Asia
+Qatar,2009,48.19,Asia
+Qatar,2010,50.8,Asia
+Qatar,2011,50.39,Asia
+Qatar,2012,50.92,Asia
+Qatar,2013,52.31,Asia
+Qatar,2014,54.32,Asia
+Qatar,2015,59.67,Asia
+Qatar,2016,60.46,Asia
+Qatar,2017,57.63,Asia
+Qatar,2018,57.63,Asia
+Qatar,2019,57.38,Asia
+Qatar,2020,56.61,Asia
+Qatar,2021,59.33,Asia
+Romania,1995,55.4,Europe
+Romania,1997,56.17,Europe
+Romania,1998,55.39,Europe
+Romania,1999,55.428,Europe
+Romania,2000,54.488,Europe
+Romania,2001,53.654,Europe
+Romania,2002,47.388,Europe
+Romania,2003,45.939,Europe
+Romania,2004,45.714,Europe
+Romania,2005,43.855,Europe
+Romania,2006,44.913,Europe
+Romania,2007,44.891,Europe
+Romania,2008,44.62,Europe
+Romania,2009,43.91,Europe
+Romania,2010,43.333,Europe
+Romania,2011,43.107,Europe
+Romania,2012,43.429,Europe
+Romania,2013,43.078,Europe
+Romania,2014,43.344,Europe
+Romania,2015,42.578,Europe
+Romania,2016,42.221,Europe
+Romania,2017,44.035,Europe
+Romania,2018,44.04,Europe
+Romania,2019,44.023,Europe
+Romania,2020,43.205,Europe
+Romania,2021,38.954,Europe
+Romania,2022,40.159,Europe
+Romania,2023,39.781,Europe
+Romania,2024,40.567,Europe
+Russia,1992,60.758,Europe
+Russia,1993,57.978,Europe
+Russia,1994,54.362,Europe
+Russia,1995,52.941,Europe
+Russia,1996,51.914,Europe
+Russia,1997,49.524,Europe
+Russia,1998,47.923,Europe
+Russia,1999,52.013,Europe
+Russia,2000,53.806,Europe
+Russia,2001,53.853,Europe
+Russia,2002,55.506,Europe
+Russia,2003,55.267,Europe
+Russia,2004,56.256,Europe
+Russia,2005,57.201,Europe
+Russia,2006,57.813,Europe
+Russia,2007,58.89,Europe
+Russia,2008,58.531,Europe
+Russia,2009,57.742,Europe
+Russia,2010,57.934,Europe
+Russia,2011,59.108,Europe
+Russia,2012,59.984,Europe
+Russia,2013,59.705,Europe
+Russia,2014,60.213,Europe
+Russia,2015,60.007,Europe
+Russia,2016,60.362,Europe
+Russia,2017,52.837,Europe
+Russia,2018,53.159,Europe
+Russia,2019,52.889,Europe
+Russia,2020,52.032,Europe
+Russia,2021,52.729,Europe
+Russia,2022,53.334,Europe
+Russia,2023,54.414,Europe
+Russia,2024,55.089,Europe
+Rwanda,1989,88.5,Africa
+Rwanda,1996,92.84,Africa
+Rwanda,2002,76.83,Africa
+Rwanda,2014,82.679,Africa
+Rwanda,2017,47.879,Africa
+Rwanda,2018,48.092,Africa
+Rwanda,2019,45.677,Africa
+Rwanda,2020,49.407,Africa
+Rwanda,2021,43.479,Africa
+Rwanda,2022,45.671,Africa
+Rwanda,2023,49.815,Africa
+Rwanda,2024,49.622,Africa
+Saint Kitts and Nevis,1980,39.99,North America
+Saint Kitts and Nevis,1991,54.33,North America
+Saint Kitts and Nevis,2001,61.67,North America
+Saint Lucia,1993,47.8,North America
+Saint Lucia,2000,65.8,North America
+Saint Lucia,2003,44.94,North America
+Saint Lucia,2004,46.3,North America
+Saint Lucia,2005,46.9,North America
+Saint Lucia,2006,48.2,North America
+Saint Lucia,2007,48.3,North America
+Saint Lucia,2008,44.68,North America
+Saint Lucia,2009,48.08,North America
+Saint Lucia,2011,49.31,North America
+Saint Lucia,2012,50.88,North America
+Saint Lucia,2013,48.24,North America
+Saint Lucia,2016,50.082,North America
+Saint Lucia,2017,51.138,North America
+Saint Lucia,2018,51.163,North America
+Saint Lucia,2019,53.915,North America
+Saint Lucia,2020,48.402,North America
+Saint Lucia,2021,50.168,North America
+Saint Lucia,2022,52.197,North America
+Saint Lucia,2023,53.858,North America
+Saint Lucia,2024,55.452,North America
+Samoa,1976,38.7,Oceania
+Samoa,2001,30.29,Oceania
+Samoa,2006,32.84,Oceania
+Samoa,2008,34.4,Oceania
+Samoa,2012,21.884,Oceania
+Samoa,2014,21.89,Oceania
+Samoa,2017,35.132,Oceania
+Samoa,2018,31.709,Oceania
+Samoa,2022,28.969,Oceania
+San Marino,1985,43.67,Europe
+San Marino,1986,44.83,Europe
+San Marino,1987,45.65,Europe
+San Marino,1988,46.41,Europe
+San Marino,1989,46.51,Europe
+San Marino,1990,46.94,Europe
+San Marino,1991,48.78,Europe
+San Marino,1992,49.78,Europe
+San Marino,1993,50.3,Europe
+San Marino,1995,51.68,Europe
+San Marino,1996,51.65,Europe
+San Marino,1997,52.83,Europe
+San Marino,1998,53.4,Europe
+San Marino,2015,77.28,Europe
+San Marino,2016,76.44,Europe
+San Marino,2017,62.61,Europe
+San Marino,2018,62.84,Europe
+San Marino,2019,63.69,Europe
+San Marino,2020,62.55,Europe
+San Marino,2021,64.49,Europe
+San Marino,2022,65.51,Europe
+Sao Tome and Principe,2000,27.5,Africa
+Sao Tome and Principe,2006,21.71,Africa
+Sao Tome and Principe,2017,28.328,Africa
+Saudi Arabia,1992,13.8,Asia
+Saudi Arabia,1999,15.5,Asia
+Saudi Arabia,2000,14.4,Asia
+Saudi Arabia,2001,14.1,Asia
+Saudi Arabia,2002,13.7,Asia
+Saudi Arabia,2006,15.8,Asia
+Saudi Arabia,2007,15.57,Asia
+Saudi Arabia,2008,15.343,Asia
+Saudi Arabia,2009,14.617,Asia
+Saudi Arabia,2012,15.958,Asia
+Saudi Arabia,2013,15.767,Asia
+Saudi Arabia,2014,15.925,Asia
+Saudi Arabia,2015,16.8,Asia
+Saudi Arabia,2017,15.814,Asia
+Saudi Arabia,2018,17.411,Asia
+Saudi Arabia,2019,19.396,Asia
+Saudi Arabia,2020,22.791,Asia
+Saudi Arabia,2021,28.585,Asia
+Saudi Arabia,2022,29.166,Asia
+Saudi Arabia,2023,30.191,Asia
+Saudi Arabia,2024,29.727,Asia
+Senegal,1991,49.7,Africa
+Senegal,2006,29.31,Africa
+Senegal,2011,42.429,Africa
+Senegal,2015,31.983,Africa
+Senegal,2016,37.473,Africa
+Senegal,2017,34.887,Africa
+Senegal,2019,36.334,Africa
+Senegal,2022,30.149,Africa
+Senegal,2023,33.56,Africa
+Senegal,2024,28.777,Africa
+Serbia,2005,32.91,Europe
+Serbia,2006,32.02,Europe
+Serbia,2007,33.81,Europe
+Serbia,2008,36.457,Europe
+Serbia,2009,33.976,Europe
+Serbia,2010,31.132,Europe
+Serbia,2011,28.988,Europe
+Serbia,2012,28.728,Europe
+Serbia,2013,30.803,Europe
+Serbia,2014,34.895,Europe
+Serbia,2015,35.31,Europe
+Serbia,2016,38.128,Europe
+Serbia,2017,39.684,Europe
+Serbia,2018,40.293,Europe
+Serbia,2019,41.88,Europe
+Serbia,2020,42.132,Europe
+Serbia,2021,43.702,Europe
+Serbia,2022,45.716,Europe
+Serbia,2023,47.049,Europe
+Serbia,2024,48.813,Europe
+Seychelles,2011,59.14,Africa
+Seychelles,2014,64.245,Africa
+Seychelles,2015,64.01,Africa
+Seychelles,2016,63.412,Africa
+Seychelles,2017,64.371,Africa
+Seychelles,2018,64.296,Africa
+Seychelles,2019,61.62,Africa
+Seychelles,2020,62.004,Africa
+Seychelles,2023,59.798,Africa
+Seychelles,2024,61.54,Africa
+Sierra Leone,2003,62.3,Africa
+Sierra Leone,2004,67.51,Africa
+Sierra Leone,2014,54.157,Africa
+Sierra Leone,2018,50.452,Africa
+Singapore,1975,32.96,Asia
+Singapore,1976,34.65,Asia
+Singapore,1977,36.23,Asia
+Singapore,1978,38.48,Asia
+Singapore,1979,40.18,Asia
+Singapore,1980,42.8,Asia
+Singapore,1982,47.02,Asia
+Singapore,1983,47.39,Asia
+Singapore,1984,48.14,Asia
+Singapore,1985,46.02,Asia
+Singapore,1986,45.55,Asia
+Singapore,1987,47.85,Asia
+Singapore,1988,50.05,Asia
+Singapore,1989,51.88,Asia
+Singapore,1991,37.09,Asia
+Singapore,1992,41.28,Asia
+Singapore,1993,40.06,Asia
+Singapore,1994,40.41,Asia
+Singapore,1995,38.76,Asia
+Singapore,1996,39.65,Asia
+Singapore,1997,39.03,Asia
+Singapore,1998,37.66,Asia
+Singapore,1999,48.1,Asia
+Singapore,2000,46.89,Asia
+Singapore,2001,49.6,Asia
+Singapore,2002,47.7,Asia
+Singapore,2003,47.7,Asia
+Singapore,2004,48.1,Asia
+Singapore,2006,51.58,Asia
+Singapore,2007,50.76,Asia
+Singapore,2008,53.16,Asia
+Singapore,2009,51.57,Asia
+Singapore,2010,53.97,Asia
+Singapore,2011,54.51,Asia
+Singapore,2012,55.27,Asia
+Singapore,2013,55.55,Asia
+Singapore,2014,56.23,Asia
+Singapore,2015,58.04,Asia
+Singapore,2016,57.68,Asia
+Singapore,2017,57.21,Asia
+Singapore,2018,57.76,Asia
+Singapore,2019,58.32,Asia
+Singapore,2020,57.73,Asia
+Singapore,2021,60.963,Asia
+Singapore,2022,60.948,Asia
+Singapore,2023,60.331,Asia
+Singapore,2024,60.332,Asia
+Slovakia,1994,44.115,Europe
+Slovakia,1995,44.395,Europe
+Slovakia,1996,45.654,Europe
+Slovakia,1997,45.122,Europe
+Slovakia,1998,44.69,Europe
+Slovakia,1999,43.397,Europe
+Slovakia,2000,42.838,Europe
+Slovakia,2001,43.073,Europe
+Slovakia,2002,42.734,Europe
+Slovakia,2003,43.502,Europe
+Slovakia,2004,42.462,Europe
+Slovakia,2005,42.464,Europe
+Slovakia,2006,43.243,Europe
+Slovakia,2007,44.191,Europe
+Slovakia,2008,45.437,Europe
+Slovakia,2009,43.86,Europe
+Slovakia,2010,43.407,Europe
+Slovakia,2011,43.309,Europe
+Slovakia,2012,43.321,Europe
+Slovakia,2013,43.63,Europe
+Slovakia,2014,45.203,Europe
+Slovakia,2015,45.273,Europe
+Slovakia,2016,46.907,Europe
+Slovakia,2017,48.265,Europe
+Slovakia,2018,48.637,Europe
+Slovakia,2019,49.183,Europe
+Slovakia,2020,48.231,Europe
+Slovakia,2021,51.151,Europe
+Slovakia,2022,52.589,Europe
+Slovakia,2023,52.896,Europe
+Slovakia,2024,52.716,Europe
+Slovenia,1993,46.91,Europe
+Slovenia,1994,47.04,Europe
+Slovenia,1995,48.46,Europe
+Slovenia,1996,47.802,Europe
+Slovenia,1997,48.713,Europe
+Slovenia,1998,49.378,Europe
+Slovenia,1999,47.607,Europe
+Slovenia,2000,47.784,Europe
+Slovenia,2001,48.051,Europe
+Slovenia,2002,48.646,Europe
+Slovenia,2003,46.658,Europe
+Slovenia,2004,49.445,Europe
+Slovenia,2005,49.173,Europe
+Slovenia,2006,49.435,Europe
+Slovenia,2007,50.213,Europe
+Slovenia,2008,50.958,Europe
+Slovenia,2009,50.491,Europe
+Slovenia,2010,49.516,Europe
+Slovenia,2011,48.055,Europe
+Slovenia,2012,47.325,Europe
+Slovenia,2013,45.972,Europe
+Slovenia,2014,46.715,Europe
+Slovenia,2015,46.682,Europe
+Slovenia,2016,47.543,Europe
+Slovenia,2017,49.785,Europe
+Slovenia,2018,50.689,Europe
+Slovenia,2019,50.587,Europe
+Slovenia,2020,50.175,Europe
+Slovenia,2021,51.174,Europe
+Slovenia,2022,51.903,Europe
+Slovenia,2023,51.81,Europe
+Slovenia,2024,51.758,Europe
+Solomon Islands,1999,15.108,Oceania
+Solomon Islands,2005,65.474,Oceania
+Solomon Islands,2009,60.98,Oceania
+Solomon Islands,2013,83.297,Oceania
+Somalia,2019,16.273,Africa
+Somalia,2022,17.398,Africa
+South Africa,1994,29.7,Africa
+South Africa,1995,30.1,Africa
+South Africa,1996,27.3,Africa
+South Africa,1997,22.4,Africa
+South Africa,1998,25.7,Africa
+South Africa,1999,29.8,Africa
+South Africa,2000,27.416,Africa
+South Africa,2001,38.14,Africa
+South Africa,2002,36.07,Africa
+South Africa,2003,34.78,Africa
+South Africa,2004,34.45,Africa
+South Africa,2005,36.16,Africa
+South Africa,2006,37.79,Africa
+South Africa,2007,37.38,Africa
+South Africa,2008,35.595,Africa
+South Africa,2009,34.444,Africa
+South Africa,2010,32.592,Africa
+South Africa,2011,32.788,Africa
+South Africa,2012,32.985,Africa
+South Africa,2013,33.924,Africa
+South Africa,2014,33.859,Africa
+South Africa,2015,34.526,Africa
+South Africa,2016,33.839,Africa
+South Africa,2017,34.329,Africa
+South Africa,2018,34.358,Africa
+South Africa,2019,33.702,Africa
+South Africa,2020,30.405,Africa
+South Africa,2021,28.88,Africa
+South Africa,2022,30.407,Africa
+South Africa,2023,32.066,Africa
+South Africa,2024,32.625,Africa
+South Korea,1980,41.25,Asia
+South Korea,1981,41.26,Asia
+South Korea,1982,42.31,Asia
+South Korea,1983,41.88,Asia
+South Korea,1984,39.77,Asia
+South Korea,1985,40.92,Asia
+South Korea,1986,42.2,Asia
+South Korea,1987,44.14,Asia
+South Korea,1988,44.23,Asia
+South Korea,1989,45.71,Asia
+South Korea,1990,46.15,Asia
+South Korea,1991,46.18,Asia
+South Korea,1992,46.11,Asia
+South Korea,1993,46.02,Asia
+South Korea,1994,46.9,Asia
+South Korea,1995,47.56,Asia
+South Korea,1996,48.09,Asia
+South Korea,1997,48.6,Asia
+South Korea,1998,44.39,Asia
+South Korea,1999,45.19,Asia
+South Korea,2000,47.784,Asia
+South Korea,2001,48.511,Asia
+South Korea,2002,49.171,Asia
+South Korea,2003,48.011,Asia
+South Korea,2004,49.174,Asia
+South Korea,2005,49.242,Asia
+South Korea,2006,49.659,Asia
+South Korea,2007,49.724,Asia
+South Korea,2008,49.432,Asia
+South Korea,2009,48.49,Asia
+South Korea,2010,48.62,Asia
+South Korea,2011,48.899,Asia
+South Korea,2012,49.163,Asia
+South Korea,2013,49.521,Asia
+South Korea,2014,50.409,Asia
+South Korea,2015,50.617,Asia
+South Korea,2016,50.791,Asia
+South Korea,2017,51.307,Asia
+South Korea,2018,51.305,Asia
+South Korea,2019,51.922,Asia
+South Korea,2020,51.061,Asia
+South Korea,2021,51.692,Asia
+South Korea,2022,53.372,Asia
+South Korea,2023,54.547,Asia
+South Korea,2024,55.193,Asia
+South Sudan,2008,61.929,Africa
+Spain,1977,26.31,Europe
+Spain,1978,25.48,Europe
+Spain,1979,24.89,Europe
+Spain,1980,23.71,Europe
+Spain,1981,22.52,Europe
+Spain,1982,22.14,Europe
+Spain,1983,22.11,Europe
+Spain,1984,21.34,Europe
+Spain,1985,20.84,Europe
+Spain,1986,20.749,Europe
+Spain,1987,21.828,Europe
+Spain,1988,22.852,Europe
+Spain,1989,23.935,Europe
+Spain,1990,24.745,Europe
+Spain,1991,25.035,Europe
+Spain,1992,25.87,Europe
+Spain,1993,25.03,Europe
+Spain,1994,24.863,Europe
+Spain,1995,25.567,Europe
+Spain,1996,26.302,Europe
+Spain,1997,27.421,Europe
+Spain,1998,28.195,Europe
+Spain,1999,30.198,Europe
+Spain,2000,32.429,Europe
+Spain,2001,33.614,Europe
+Spain,2002,35.368,Europe
+Spain,2003,36.779,Europe
+Spain,2004,38.242,Europe
+Spain,2005,40.92,Europe
+Spain,2006,42.495,Europe
+Spain,2007,43.739,Europe
+Spain,2008,43.884,Europe
+Spain,2009,42.129,Europe
+Spain,2010,41.626,Europe
+Spain,2011,41.291,Europe
+Spain,2012,40.073,Europe
+Spain,2013,39.155,Europe
+Spain,2014,39.614,Europe
+Spain,2015,40.61,Europe
+Spain,2016,41.699,Europe
+Spain,2017,42.63,Europe
+Spain,2018,43.51,Europe
+Spain,2019,44.263,Europe
+Spain,2020,42.621,Europe
+Spain,2021,43.826,Europe
+Spain,2022,44.946,Europe
+Spain,2023,45.958,Europe
+Spain,2024,46.507,Europe
+Sri Lanka,1981,15.59,Asia
+Sri Lanka,1985,30.23,Asia
+Sri Lanka,1994,29.31,Asia
+Sri Lanka,1995,29.16,Asia
+Sri Lanka,1996,29.78,Asia
+Sri Lanka,1997,30.64,Asia
+Sri Lanka,1998,35.55,Asia
+Sri Lanka,1999,33.6,Asia
+Sri Lanka,2001,28.2,Asia
+Sri Lanka,2002,29.2,Asia
+Sri Lanka,2005,27.2,Asia
+Sri Lanka,2008,31.57,Asia
+Sri Lanka,2009,32.17,Asia
+Sri Lanka,2010,31.78,Asia
+Sri Lanka,2011,31.832,Asia
+Sri Lanka,2012,30.89,Asia
+Sri Lanka,2013,32.045,Asia
+Sri Lanka,2014,31.459,Asia
+Sri Lanka,2015,33.15,Asia
+Sri Lanka,2016,33.37,Asia
+Sri Lanka,2017,34.251,Asia
+Sri Lanka,2018,31.177,Asia
+Sri Lanka,2019,31.902,Asia
+Sri Lanka,2020,29.34,Asia
+Sri Lanka,2021,29.282,Asia
+Sri Lanka,2022,29.995,Asia
+Sri Lanka,2023,29.115,Asia
+Sudan,2008,19.665,Africa
+Sudan,2011,19.623,Africa
+Sudan,2022,12.367,Africa
+Suriname,1990,34.49,South America
+Suriname,1992,29.66,South America
+Suriname,1993,30.97,South America
+Suriname,1995,29.04,South America
+Suriname,1999,26.25,South America
+Suriname,2009,42.86,South America
+Suriname,2010,41.67,South America
+Suriname,2011,43.22,South America
+Suriname,2012,43.78,South America
+Suriname,2013,43.03,South America
+Suriname,2014,44.47,South America
+Suriname,2015,42.19,South America
+Suriname,2016,40.305,South America
+Sweden,1975,53.06,Europe
+Sweden,1990,69.22,Europe
+Sweden,1991,67.84,Europe
+Sweden,1992,65.36,Europe
+Sweden,1993,61.86,Europe
+Sweden,1994,60.72,Europe
+Sweden,1995,60.977,Europe
+Sweden,1996,52.443,Europe
+Sweden,1997,50.995,Europe
+Sweden,1998,50.581,Europe
+Sweden,1999,52.55,Europe
+Sweden,2000,53.639,Europe
+Sweden,2001,56.041,Europe
+Sweden,2002,56.01,Europe
+Sweden,2003,55.958,Europe
+Sweden,2004,54.945,Europe
+Sweden,2005,54.552,Europe
+Sweden,2006,54.939,Europe
+Sweden,2007,55.825,Europe
+Sweden,2008,55.877,Europe
+Sweden,2009,54.63,Europe
+Sweden,2010,61.389,Europe
+Sweden,2011,62.596,Europe
+Sweden,2012,63.0,Europe
+Sweden,2013,63.267,Europe
+Sweden,2014,63.796,Europe
+Sweden,2015,64.436,Europe
+Sweden,2016,65.085,Europe
+Sweden,2017,65.697,Europe
+Sweden,2018,66.231,Europe
+Sweden,2019,66.096,Europe
+Sweden,2020,64.556,Europe
+Sweden,2021,57.337,Europe
+Sweden,2022,58.532,Europe
+Sweden,2023,59.318,Europe
+Sweden,2024,59.02,Europe
+Switzerland,1978,33.69,Europe
+Switzerland,1979,34.33,Europe
+Switzerland,1980,35.32,Europe
+Switzerland,1985,37.22,Europe
+Switzerland,1986,38.04,Europe
+Switzerland,1988,40.46,Europe
+Switzerland,1989,41.76,Europe
+Switzerland,1990,43.31,Europe
+Switzerland,1991,50.586,Europe
+Switzerland,1992,50.682,Europe
+Switzerland,1993,50.515,Europe
+Switzerland,1994,49.955,Europe
+Switzerland,1995,50.237,Europe
+Switzerland,1996,54.625,Europe
+Switzerland,1997,54.682,Europe
+Switzerland,1998,55.773,Europe
+Switzerland,1999,56.106,Europe
+Switzerland,2000,55.829,Europe
+Switzerland,2001,56.791,Europe
+Switzerland,2002,57.466,Europe
+Switzerland,2003,56.794,Europe
+Switzerland,2004,56.297,Europe
+Switzerland,2005,56.319,Europe
+Switzerland,2006,56.948,Europe
+Switzerland,2007,57.234,Europe
+Switzerland,2008,58.863,Europe
+Switzerland,2009,58.784,Europe
+Switzerland,2010,56.864,Europe
+Switzerland,2011,57.632,Europe
+Switzerland,2012,57.956,Europe
+Switzerland,2013,58.137,Europe
+Switzerland,2014,58.817,Europe
+Switzerland,2015,59.223,Europe
+Switzerland,2016,59.691,Europe
+Switzerland,2017,59.444,Europe
+Switzerland,2018,59.699,Europe
+Switzerland,2019,60.015,Europe
+Switzerland,2020,59.386,Europe
+Switzerland,2021,59.255,Europe
+Switzerland,2022,59.209,Europe
+Switzerland,2023,59.886,Europe
+Switzerland,2024,60.054,Europe
+Syria,1993,19.5,Asia
+Syria,1995,23.0,Asia
+Syria,1997,14.6,Asia
+Syria,1999,18.5,Asia
+Syria,2000,20.8,Asia
+Syria,2001,16.51,Asia
+Syria,2002,17.8,Asia
+Syria,2003,14.9,Asia
+Syria,2006,11.4,Asia
+Syria,2007,10.46,Asia
+Syria,2008,11.16,Asia
+Syria,2009,10.11,Asia
+Syria,2010,10.1,Asia
+Tajikistan,2003,43.24,Asia
+Tajikistan,2004,47.79,Asia
+Tajikistan,2009,27.955,Asia
+Tajikistan,2016,22.458,Asia
+Tanzania,2001,81.904,Africa
+Tanzania,2006,83.299,Africa
+Tanzania,2008,91.608,Africa
+Tanzania,2010,80.723,Africa
+Tanzania,2011,77.41,Africa
+Tanzania,2012,70.618,Africa
+Tanzania,2013,71.16,Africa
+Tanzania,2014,77.974,Africa
+Tanzania,2020,77.491,Africa
+Tanzania,2024,78.942,Africa
+Thailand,1976,58.43,Asia
+Thailand,1978,67.03,Asia
+Thailand,1979,64.23,Asia
+Thailand,1980,79.98,Asia
+Thailand,1982,66.69,Asia
+Thailand,1984,67.39,Asia
+Thailand,1987,72.87,Asia
+Thailand,1988,76.57,Asia
+Thailand,1989,77.73,Asia
+Thailand,1990,76.11,Asia
+Thailand,1994,70.36,Asia
+Thailand,1996,66.02,Asia
+Thailand,1997,66.98,Asia
+Thailand,2000,67.546,Asia
+Thailand,2007,67.843,Asia
+Thailand,2009,63.43,Asia
+Thailand,2010,63.276,Asia
+Thailand,2011,65.36,Asia
+Thailand,2012,64.88,Asia
+Thailand,2013,61.919,Asia
+Thailand,2014,61.185,Asia
+Thailand,2015,60.727,Asia
+Thailand,2016,59.751,Asia
+Thailand,2017,58.886,Asia
+Thailand,2018,59.21,Asia
+Thailand,2019,58.574,Asia
+Thailand,2020,58.544,Asia
+Thailand,2021,58.486,Asia
+Thailand,2022,59.225,Asia
+Thailand,2023,60.124,Asia
+Thailand,2024,59.312,Asia
+Togo,2006,77.697,Africa
+Togo,2010,61.015,Africa
+Togo,2011,75.13,Africa
+Togo,2015,60.192,Africa
+Togo,2017,54.336,Africa
+Togo,2019,70.058,Africa
+Togo,2022,67.609,Africa
+Tonga,1984,18.58,Oceania
+Tonga,2003,31.67,Oceania
+Tonga,2016,40.913,Oceania
+Tonga,2018,41.497,Oceania
+Tonga,2021,49.27,Oceania
+Tonga,2023,41.943,Oceania
+Trinidad and Tobago,1971,17.13,North America
+Trinidad and Tobago,1974,17.72,North America
+Trinidad and Tobago,1978,19.89,North America
+Trinidad and Tobago,1979,30.59,North America
+Trinidad and Tobago,1981,32.47,North America
+Trinidad and Tobago,1983,32.4,North America
+Trinidad and Tobago,1985,33.16,North America
+Trinidad and Tobago,1986,31.58,North America
+Trinidad and Tobago,1987,29.63,North America
+Trinidad and Tobago,1988,32.26,North America
+Trinidad and Tobago,1989,31.08,North America
+Trinidad and Tobago,1990,28.68,North America
+Trinidad and Tobago,1992,33.6,North America
+Trinidad and Tobago,1994,34.4,North America
+Trinidad and Tobago,1997,36.9,North America
+Trinidad and Tobago,2000,39.85,North America
+Trinidad and Tobago,2007,47.63,North America
+Trinidad and Tobago,2008,49.63,North America
+Trinidad and Tobago,2009,47.89,North America
+Trinidad and Tobago,2010,47.343,North America
+Trinidad and Tobago,2011,46.313,North America
+Trinidad and Tobago,2012,48.467,North America
+Trinidad and Tobago,2013,48.786,North America
+Trinidad and Tobago,2014,49.718,North America
+Trinidad and Tobago,2015,47.911,North America
+Trinidad and Tobago,2016,48.035,North America
+Trinidad and Tobago,2019,45.962,North America
+Trinidad and Tobago,2020,44.373,North America
+Trinidad and Tobago,2021,43.878,North America
+Trinidad and Tobago,2022,44.919,North America
+Trinidad and Tobago,2023,44.923,North America
+Trinidad and Tobago,2024,45.096,North America
+Tunisia,1989,15.87,Africa
+Tunisia,1994,18.74,Africa
+Tunisia,2005,20.035,Africa
+Tunisia,2006,20.699,Africa
+Tunisia,2007,20.775,Africa
+Tunisia,2008,20.79,Africa
+Tunisia,2009,20.143,Africa
+Tunisia,2010,20.141,Africa
+Tunisia,2011,18.066,Africa
+Tunisia,2012,19.174,Africa
+Tunisia,2013,19.693,Africa
+Tunisia,2014,16.524,Africa
+Tunisia,2015,20.252,Africa
+Tunisia,2016,20.362,Africa
+Tunisia,2017,20.494,Africa
+Tunisia,2019,21.036,Africa
+Tunisia,2022,21.791,Africa
+Tunisia,2023,21.221,Africa
+Turkey,1988,32.98,Asia
+Turkey,1989,34.41,Asia
+Turkey,1990,31.25,Asia
+Turkey,1991,31.7,Asia
+Turkey,1992,30.19,Asia
+Turkey,1993,24.29,Asia
+Turkey,1994,28.77,Asia
+Turkey,1995,28.67,Asia
+Turkey,1996,28.74,Asia
+Turkey,1997,26.58,Asia
+Turkey,1998,27.27,Asia
+Turkey,1999,27.73,Asia
+Turkey,2000,24.901,Asia
+Turkey,2001,25.113,Asia
+Turkey,2002,25.281,Asia
+Turkey,2003,23.898,Asia
+Turkey,2004,20.774,Asia
+Turkey,2005,20.692,Asia
+Turkey,2006,20.965,Asia
+Turkey,2007,21.019,Asia
+Turkey,2008,21.641,Asia
+Turkey,2009,22.309,Asia
+Turkey,2010,24.026,Asia
+Turkey,2011,25.568,Asia
+Turkey,2012,26.317,Asia
+Turkey,2013,27.099,Asia
+Turkey,2014,26.659,Asia
+Turkey,2015,27.521,Asia
+Turkey,2016,27.998,Asia
+Turkey,2017,28.86,Asia
+Turkey,2018,29.425,Asia
+Turkey,2019,28.697,Asia
+Turkey,2020,26.266,Asia
+Turkey,2021,27.991,Asia
+Turkey,2022,30.406,Asia
+Turkey,2023,31.312,Asia
+Turkey,2024,32.464,Asia
+Tuvalu,2002,42.79,Oceania
+Tuvalu,2010,50.036,Oceania
+Tuvalu,2016,32.12,Oceania
+Tuvalu,2017,27.7,Oceania
+Tuvalu,2022,32.306,Oceania
+Uganda,2002,76.7,Africa
+Uganda,2003,35.71,Africa
+Uganda,2005,79.0,Africa
+Uganda,2010,69.125,Africa
+Uganda,2011,77.047,Africa
+Uganda,2012,62.902,Africa
+Uganda,2013,81.71,Africa
+Uganda,2014,74.075,Africa
+Uganda,2017,66.514,Africa
+Uganda,2019,73.002,Africa
+Uganda,2021,71.687,Africa
+Ukraine,2001,37.889,Europe
+Ukraine,2004,52.866,Europe
+Ukraine,2005,53.138,Europe
+Ukraine,2006,53.02,Europe
+Ukraine,2007,53.69,Europe
+Ukraine,2008,54.043,Europe
+Ukraine,2009,53.873,Europe
+Ukraine,2014,51.9,Europe
+Ukraine,2015,51.66,Europe
+Ukraine,2016,51.59,Europe
+Ukraine,2017,51.36,Europe
+Ukraine,2018,52.534,Europe
+Ukraine,2019,45.376,Europe
+Ukraine,2020,43.763,Europe
+Ukraine,2021,42.92,Europe
+United Arab Emirates,1975,9.73,Asia
+United Arab Emirates,1980,15.31,Asia
+United Arab Emirates,1995,30.6,Asia
+United Arab Emirates,2005,35.13,Asia
+United Arab Emirates,2008,36.81,Asia
+United Arab Emirates,2009,37.52,Asia
+United Arab Emirates,2017,49.054,Asia
+United Arab Emirates,2018,49.614,Asia
+United Arab Emirates,2019,54.541,Asia
+United Arab Emirates,2020,58.293,Asia
+United Arab Emirates,2021,49.316,Asia
+United Arab Emirates,2022,51.407,Asia
+United Arab Emirates,2023,52.153,Asia
+United Arab Emirates,2024,52.022,Asia
+United Kingdom,1978,34.11,Europe
+United Kingdom,1979,35.07,Europe
+United Kingdom,1980,35.09,Europe
+United Kingdom,1983,41.196,Europe
+United Kingdom,1984,42.433,Europe
+United Kingdom,1985,43.348,Europe
+United Kingdom,1986,43.807,Europe
+United Kingdom,1987,44.761,Europe
+United Kingdom,1988,46.258,Europe
+United Kingdom,1989,48.375,Europe
+United Kingdom,1990,48.972,Europe
+United Kingdom,1991,48.403,Europe
+United Kingdom,1992,48.502,Europe
+United Kingdom,1993,48.406,Europe
+United Kingdom,1994,48.626,Europe
+United Kingdom,1995,48.836,Europe
+United Kingdom,1996,49.55,Europe
+United Kingdom,1997,50.213,Europe
+United Kingdom,1998,50.474,Europe
+United Kingdom,1999,51.016,Europe
+United Kingdom,2000,51.558,Europe
+United Kingdom,2001,51.855,Europe
+United Kingdom,2002,52.255,Europe
+United Kingdom,2003,52.335,Europe
+United Kingdom,2004,52.63,Europe
+United Kingdom,2005,52.845,Europe
+United Kingdom,2006,52.972,Europe
+United Kingdom,2007,52.724,Europe
+United Kingdom,2008,52.943,Europe
+United Kingdom,2009,52.332,Europe
+United Kingdom,2010,51.976,Europe
+United Kingdom,2011,51.863,Europe
+United Kingdom,2012,51.971,Europe
+United Kingdom,2013,52.581,Europe
+United Kingdom,2014,53.453,Europe
+United Kingdom,2015,53.997,Europe
+United Kingdom,2016,54.693,Europe
+United Kingdom,2017,55.096,Europe
+United Kingdom,2018,55.512,Europe
+United Kingdom,2019,56.408,Europe
+United Kingdom,2020,56.167,Europe
+United Kingdom,2021,55.663,Europe
+United Kingdom,2022,56.054,Europe
+United Kingdom,2023,55.967,Europe
+United Kingdom,2024,56.031,Europe
+United States,1960,35.5,North America
+United States,1961,35.4,North America
+United States,1962,35.6,North America
+United States,1963,35.8,North America
+United States,1964,36.3,North America
+United States,1965,37.1,North America
+United States,1966,38.3,North America
+United States,1967,39.0,North America
+United States,1968,39.6,North America
+United States,1969,40.7,North America
+United States,1970,40.8,North America
+United States,1971,40.4,North America
+United States,1972,41.0,North America
+United States,1973,42.0,North America
+United States,1974,42.6,North America
+United States,1975,42.0,North America
+United States,1976,43.2,North America
+United States,1977,44.5,North America
+United States,1978,46.4,North America
+United States,1979,47.5,North America
+United States,1980,47.7,North America
+United States,1981,48.0,North America
+United States,1982,47.7,North America
+United States,1983,48.0,North America
+United States,1984,49.5,North America
+United States,1985,50.4,North America
+United States,1986,51.4,North America
+United States,1987,52.5,North America
+United States,1988,53.4,North America
+United States,1989,54.3,North America
+United States,1990,54.3,North America
+United States,1991,53.7,North America
+United States,1992,53.8,North America
+United States,1993,54.1,North America
+United States,1994,55.299,North America
+United States,1995,55.699,North America
+United States,1996,56.097,North America
+United States,1997,56.859,North America
+United States,1998,57.082,North America
+United States,1999,57.43,North America
+United States,2000,57.485,North America
+United States,2001,57.005,North America
+United States,2002,56.275,North America
+United States,2003,56.134,North America
+United States,2004,55.97,North America
+United States,2005,56.235,North America
+United States,2006,56.616,North America
+United States,2007,56.638,North America
+United States,2008,56.247,North America
+United States,2009,54.418,North America
+United States,2010,53.568,North America
+United States,2011,53.186,North America
+United States,2012,53.131,North America
+United States,2013,53.158,North America
+United States,2014,53.521,North America
+United States,2015,53.742,North America
+United States,2016,54.081,North America
+United States,2017,54.578,North America
+United States,2018,54.888,North America
+United States,2019,55.356,North America
+United States,2020,51.511,North America
+United States,2021,53.166,North America
+United States,2022,54.736,North America
+United States,2023,55.352,North America
+United States,2024,55.243,North America
+Uruguay,1998,43.568,South America
+Uruguay,1999,42.178,South America
+Uruguay,2000,41.559,South America
+Uruguay,2001,41.507,South America
+Uruguay,2002,39.561,South America
+Uruguay,2003,39.431,South America
+Uruguay,2004,41.284,South America
+Uruguay,2005,42.655,South America
+Uruguay,2006,44.586,South America
+Uruguay,2007,46.988,South America
+Uruguay,2008,48.82,South America
+Uruguay,2009,49.651,South America
+Uruguay,2010,49.909,South America
+Uruguay,2011,52.31,South America
+Uruguay,2012,51.945,South America
+Uruguay,2013,50.879,South America
+Uruguay,2014,52.182,South America
+Uruguay,2015,51.332,South America
+Uruguay,2016,51.028,South America
+Uruguay,2017,50.757,South America
+Uruguay,2018,50.324,South America
+Uruguay,2019,50.046,South America
+Uruguay,2020,47.486,South America
+Uruguay,2021,49.889,South America
+Uruguay,2022,50.616,South America
+Uruguay,2023,51.161,South America
+Uruguay,2024,51.83,South America
+Uzbekistan,2002,32.74,Asia
+Uzbekistan,2003,33.22,Asia
+Uzbekistan,2004,37.2,Asia
+Uzbekistan,2005,37.52,Asia
+Uzbekistan,2006,38.12,Asia
+Uzbekistan,2007,37.64,Asia
+Uzbekistan,2009,63.51,Asia
+Uzbekistan,2010,62.41,Asia
+Uzbekistan,2011,61.74,Asia
+Uzbekistan,2012,62.2,Asia
+Uzbekistan,2013,63.18,Asia
+Uzbekistan,2014,63.8,Asia
+Uzbekistan,2015,64.51,Asia
+Uzbekistan,2016,65.17,Asia
+Uzbekistan,2017,65.96,Asia
+Uzbekistan,2019,58.93,Asia
+Uzbekistan,2020,36.856,Asia
+Vanuatu,2006,66.29,Oceania
+Vanuatu,2009,57.094,Oceania
+Vanuatu,2010,57.179,Oceania
+Vanuatu,2019,50.244,Oceania
+Vanuatu,2020,36.342,Oceania
+Venezuela,1984,27.04,South America
+Venezuela,1985,27.31,South America
+Venezuela,1986,27.58,South America
+Venezuela,1987,28.8,South America
+Venezuela,1988,29.39,South America
+Venezuela,1989,31.63,South America
+Venezuela,1994,33.73,South America
+Venezuela,1996,36.3,South America
+Venezuela,1998,41.5,South America
+Venezuela,2002,44.43,South America
+Venezuela,2005,43.58,South America
+Venezuela,2006,45.223,South America
+Venezuela,2007,45.821,South America
+Venezuela,2008,46.537,South America
+Venezuela,2009,46.918,South America
+Venezuela,2010,46.048,South America
+Venezuela,2011,45.96,South America
+Venezuela,2012,45.868,South America
+Venezuela,2016,45.16,South America
+Venezuela,2017,50.506,South America
+Venezuela,2020,43.51,South America
+Vietnam,1996,71.3,Asia
+Vietnam,1997,69.0,Asia
+Vietnam,1998,68.8,Asia
+Vietnam,1999,68.7,Asia
+Vietnam,2000,67.4,Asia
+Vietnam,2001,67.3,Asia
+Vietnam,2002,67.4,Asia
+Vietnam,2003,66.7,Asia
+Vietnam,2004,65.95,Asia
+Vietnam,2007,69.169,Asia
+Vietnam,2009,70.366,Asia
+Vietnam,2010,70.803,Asia
+Vietnam,2011,70.927,Asia
+Vietnam,2012,71.08,Asia
+Vietnam,2013,71.821,Asia
+Vietnam,2014,71.891,Asia
+Vietnam,2015,71.255,Asia
+Vietnam,2016,70.732,Asia
+Vietnam,2017,70.226,Asia
+Vietnam,2018,69.725,Asia
+Vietnam,2019,69.347,Asia
+Vietnam,2020,66.195,Asia
+Vietnam,2021,66.69,Asia
+Vietnam,2022,68.125,Asia
+Vietnam,2023,66.899,Asia
+Vietnam,2024,67.084,Asia
+Yemen,1999,20.0,Asia
+Yemen,2004,5.8,Asia
+Yemen,2005,5.8,Asia
+Yemen,2006,6.1,Asia
+Yemen,2007,6.1,Asia
+Yemen,2008,6.0,Asia
+Yemen,2009,5.94,Asia
+Yemen,2010,4.51,Asia
+Yemen,2014,4.46,Asia
+Zambia,1986,53.5,Africa
+Zambia,1991,41.9,Africa
+Zambia,1998,50.0,Africa
+Zambia,2015,36.18,Africa
+Zambia,2017,53.784,Africa
+Zambia,2018,49.64,Africa
+Zambia,2019,49.664,Africa
+Zambia,2020,51.061,Africa
+Zambia,2021,51.067,Africa
+Zambia,2022,50.6,Africa
+Zambia,2023,52.963,Africa
+Zimbabwe,1987,60.99,Africa
+Zimbabwe,1997,64.2,Africa
+Zimbabwe,1999,61.51,Africa
+Zimbabwe,2004,73.95,Africa
+Zimbabwe,2011,72.826,Africa
+Zimbabwe,2012,52.35,Africa
+Zimbabwe,2014,76.099,Africa
+Zimbabwe,2019,56.447,Africa
+Zimbabwe,2021,54.094,Africa
+Zimbabwe,2022,53.399,Africa
+Zimbabwe,2023,56.188,Africa
+Zimbabwe,2024,49.507,Africa
